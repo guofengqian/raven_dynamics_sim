@@ -1,0 +1,15 @@
+# 核心数学与矩阵运算 (Core Math & Linear Algebra)
+numpy>=1.24.0
+scipy>=1.10.0
+
+# 配置文件解析 (YAML Configuration Parser)
+pyyaml>=6.0
+
+# 自动化单元测试验收 (Milestone Testing Framework)
+pytest>=7.3.0
+
+# 结果可视化与力矩/速度曲线绘制 (Plotting & Visualization)
+matplotlib>=3.7.0
+
+# 物理引擎仿真后端 - 后期接入 MuJoCo 时取消下方注释即可 (Physics Simulation Backend)
+# mujoco>=3.0.0

@@ -1,0 +1,9 @@
+<!-- RAVEN 仿生鸟 MuJoCo 模型预留文件 (MJCF 格式) -->
+<!-- 后期接入 MuJoCo 时，依据 config/raven_params.yaml 填充具体 body 与 actuator 参数 -->
+<mujoco model="raven_bird">
+  <option timestep="0.0005" gravity="0 0 -9.81" integrator="RK4"/>
+  <worldbody>
+    <geom name="ground" type="plane" size="5 5 0.1" rgba="0.8 0.8 0.8 1"/>
+    <!-- 待补充：机身、大腿、小腿、足部连杆与关节定义 -->
+  </worldbody>
+</mujoco>

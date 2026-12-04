@@ -1,0 +1,32 @@
+# RAVEN 仿生鸟物理与任务参数配置 (国际单位制 SI)
+
+target:
+  takeoff_velocity_y: 2.5       # 目标起飞垂直速度 (m/s)
+  stance_stroke_y: 0.15         # 有效蹬地伸展行程 (m)
+  gravity: 9.81                 # 重力加速度 (m/s^2)
+
+body:
+  mass: 0.65                    # 机身质量 (kg)
+  inertia_zz: 0.0045            # 绕 z 轴俯仰转动惯量 (kg*m^2)
+
+links:
+  thigh_length: 0.12            # 大腿 / 胫跗骨段长度 (m)
+  thigh_mass: 0.05              # 大腿 / 胫跗骨段质量 (kg)
+  thigh_inertia: 0.0001         # 大腿 / 胫跗骨段转动惯量 (kg*m^2)
+  
+  shank_length: 0.14            # 小腿 / 跗跖骨 + 后爪组合体长度 (m)
+  shank_mass: 0.04              # 小腿 / 跗跖骨 + 后爪组合体质量 (kg)
+  shank_inertia: 0.0001         # 小腿 / 跗跖骨 + 后爪组合体转动惯量 (kg*m^2)
+
+  foot_length: 0.06             # 前爪 / 前趾段长度 (m)
+  foot_mass: 0.02               # 前爪 / 前趾段质量 (kg)
+  foot_inertia: 0.00002         # 前爪 / 前趾段转动惯量 (kg*m^2)
+
+actuators:
+  gear_ratio: [12.0, 12.0, 8.0] # 3个驱动关节的减速比 N
+  efficiency: [0.90, 0.90, 0.90]# 传动效率 eta
+  max_motor_torque: 0.5         # 电机额定峰值力矩参考值 (N*m)
+
+simulation:
+  dt: 0.0005                    # 仿真时间步长 (s)
+  mujoco_xml_path: "assets/mujoco/raven.xml"

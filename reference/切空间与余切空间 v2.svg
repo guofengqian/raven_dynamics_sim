@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+
+    <linearGradient id="manifold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#dbeafe" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="tangent-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfdf5" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#d1fae5" stop-opacity="0.90"/>
+    </linearGradient>
+    <linearGradient id="cotangent-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffbeb" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#fef3c7" stop-opacity="0.90"/>
+    </linearGradient>
+    <linearGradient id="workspace-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f3ff" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#ede9fe" stop-opacity="0.90"/>
+    </linearGradient>
+
+    <filter id="soft-shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="800" fill="#ffffff" rx="12"/>
+
+  <!-- 标题区 -->
+  <text x="45" y="42" font-size="22" font-weight="700" fill="#0f172a">切空间和余切空间：构型流形 Q 纤维结构与对偶映射</text>
+  <text x="45" y="66" font-size="13" fill="#64748b">Configuration Manifold Q = ℝ² × (S¹)⁴, Pushforward J(q) on Tangent Space T_q Q, and Pullback Jᵀ(q) on Cotangent Space T*_q Q</text>
+  <line x1="45" y1="80" x2="1235" y2="80" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- ==================== 1. 底部左侧：构型流形 Q ==================== -->
+  <g filter="url(#soft-shadow)">
+    <path d="M 80 600 Q 380 510 690 585 L 620 745 Q 310 670 40 755 Z" fill="url(#manifold-grad)" stroke="#3b82f6" stroke-width="2"/>
+  </g>
+  <path d="M 70 650 Q 370 560 670 635" fill="none" stroke="#93c5fd" stroke-width="1" stroke-dasharray="4 4"/>
+  <path d="M 55 700 Q 350 610 650 685" fill="none" stroke="#93c5fd" stroke-width="1" stroke-dasharray="4 4"/>
+  <path d="M 200 572 L 160 725" fill="none" stroke="#93c5fd" stroke-width="1" stroke-dasharray="4 4"/>
+  <path d="M 355 556 L 315 710" fill="none" stroke="#93c5fd" stroke-width="1" stroke-dasharray="4 4"/>
+  <path d="M 520 568 L 475 725" fill="none" stroke="#93c5fd" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- 构型轨迹 q(t) -->
+  <path d="M 120 710 C 210 680, 265 620, 355 628 C 435 635, 495 608, 585 592" fill="none" stroke="#1d4ed8" stroke-width="3" marker-end="url(#arrow-blue)"/>
+  <text x="125" y="736" font-size="13" font-weight="600" fill="#1e40af">构型轨迹 q(t) ∈ Q</text>
+
+  <!-- 流形标题与说明 -->
+  <text x="445" y="718" font-size="16" font-weight="700" fill="#1e3a8a">Configuration Manifold Q = ℝ² × (S¹)⁴</text>
+  <text x="445" y="738" font-size="12" fill="#2563eb">构型流形（6维光滑流形，非全局线性空间）</text>
+
+  <!-- 基点 q -->
+  <circle cx="355" cy="628" r="6.5" fill="#1d4ed8" stroke="#ffffff" stroke-width="2"/>
+  <text x="368" y="648" font-size="15" font-weight="700" fill="#1e3a8a">q ∈ Q</text>
+
+  <!-- ==================== 2. 左上方：切空间 T_q Q ==================== -->
+  <!-- 外置标题 -->
+  <text x="70" y="128" font-size="16" font-weight="700" fill="#065f46">Tangent Space T_q Q ≅ ℝ⁶</text>
+  <text x="70" y="146" font-size="12" font-weight="600" fill="#047857">切空间（固定 q 处的线性向量空间）</text>
+
+  <!-- 左侧纤维投影虚线（从切空间原点 (215, 250) 连到 q (355, 628)） -->
+  <line x1="215" y1="250" x2="355" y2="628" stroke="#059669" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <!-- 左侧纤维胶囊标签（放在虚线左侧空白处，完全避开中央区域） -->
+  <rect x="135" y="455" width="142" height="24" rx="6" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+  <text x="206" y="471" text-anchor="middle" font-size="12" font-weight="700" fill="#065f46">纤维投影 π: TQ → Q</text>
+
+  <g filter="url(#soft-shadow)">
+    <polygon points="65,180 355,150 395,310 105,340" fill="url(#tangent-grad)" stroke="#10b981" stroke-width="2"/>
+  </g>
+  <text x="125" y="325" font-size="12" fill="#047857">广义速度空间（Generalized Velocity）</text>
+
+  <!-- 切空间原点与速度向量 -->
+  <circle cx="215" cy="250" r="5" fill="#059669"/>
+  <text x="192" y="268" font-size="12" font-weight="600" fill="#065f46">0_q</text>
+  <line x1="215" y1="250" x2="315" y2="195" stroke="#059669" stroke-width="3" marker-end="url(#arrow-green)"/>
+  <text x="285" y="185" font-size="15" font-weight="700" fill="#065f46">q̇ ∈ T_q Q</text>
+
+  <!-- ==================== 3. 中上方：余切空间 T*_q Q ==================== -->
+  <!-- 外置标题 -->
+  <text x="485" y="128" font-size="16" font-weight="700" fill="#92400e">Cotangent Space T*_q Q ≅ ℝ⁶</text>
+  <text x="485" y="146" font-size="12" font-weight="600" fill="#b45309">余切空间（固定 q 处的线性对偶空间）</text>
+
+  <!-- 右侧余切纤维投影虚线（从余切空间原点 (625, 260) 连到 q (355, 628)） -->
+  <line x1="625" y1="260" x2="355" y2="628" stroke="#d97706" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <!-- 右侧余切纤维胶囊标签（放在虚线右下方，与自然对偶配对框上下错开超过 80px，绝对零重叠） -->
+  <rect x="495" y="485" width="160" height="24" rx="6" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="575" y="501" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">余切纤维 π*: T*Q → Q</text>
+
+  <g filter="url(#soft-shadow)">
+    <polygon points="475,180 795,150 835,330 515,360" fill="url(#cotangent-grad)" stroke="#f59e0b" stroke-width="2"/>
+  </g>
+
+  <!-- 余切空间原点与三类力源向量（大扇角分开） -->
+  <circle cx="625" cy="260" r="5" fill="#d97706"/>
+  <text x="605" y="278" font-size="12" font-weight="600" fill="#92400e">0*_q</text>
+
+  <!-- 向量1: 主动驱动嵌入 -->
+  <line x1="625" y1="260" x2="545" y2="205" stroke="#d97706" stroke-width="2.5" marker-end="url(#arrow-amber)"/>
+  <text x="495" y="198" font-size="12" font-weight="700" fill="#92400e">Sᵀτ (驱动嵌入)</text>
+
+  <!-- 向量2: 弹性截面 -->
+  <line x1="625" y1="260" x2="655" y2="178" stroke="#d97706" stroke-width="2.5" marker-end="url(#arrow-amber)"/>
+  <text x="630" y="170" font-size="12" font-weight="700" fill="#92400e">-dV(q) (弹性截面)</text>
+
+  <!-- 向量3: 工作空间外力拉回 -->
+  <line x1="625" y1="260" x2="775" y2="235" stroke="#7c3aed" stroke-width="2.8" marker-end="url(#arrow-purple)"/>
+  <text x="715" y="224" font-size="12" font-weight="700" fill="#5b21b6">Jᵀ(q)F (外力拉回)</text>
+
+  <text x="535" y="344" font-size="12" font-weight="700" fill="#b45309">广义力装配: F_right = Sᵀτ + f_ext ∈ T*_q Q</text>
+
+  <!-- ==================== 4. 中央对偶配对框（上移至 y=385，位于两条纤维标签上方独立留白区） ==================== -->
+  <g filter="url(#soft-shadow)">
+    <rect x="295" y="385" width="275" height="52" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.6"/>
+  </g>
+  <text x="432" y="406" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">自然对偶配对（瞬时虚功率不变性）</text>
+  <text x="432" y="426" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">⟨f, q̇⟩ = fᵀq̇ = FᵀJ(q)q̇ = ⟨F, ṗ⟩</text>
+
+  <!-- ==================== 5. 右侧：工作空间 W 与局部纤维 ==================== -->
+  <!-- 右下：工作空间 W -->
+  <g filter="url(#soft-shadow)">
+    <rect x="920" y="590" width="300" height="145" rx="12" fill="url(#workspace-grad)" stroke="#8b5cf6" stroke-width="2"/>
+  </g>
+  <text x="945" y="622" font-size="16" font-weight="700" fill="#4c1d95">Workspace W ≅ ℝ²</text>
+  <text x="945" y="644" font-size="12" fill="#6d28d9">工作空间（足端接触点 / 机身压心位置）</text>
+  <circle cx="980" cy="692" r="5.5" fill="#7c3aed"/>
+  <text x="996" y="697" font-size="15" font-weight="700" fill="#4c1d95">p = Φ(q) ∈ W</text>
+
+  <!-- 底部位置映射箭头 Φ: Q -> W -->
+  <path d="M 675 660 Q 795 638 912 664" fill="none" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arrow-blue)"/>
+  <text x="795" y="632" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1d4ed8">位置映射 Φ: Q → W</text>
+  <text x="795" y="678" text-anchor="middle" font-size="11.5" fill="#3b82f6">(正向运动学 Position Map)</text>
+
+  <!-- 右上：工作空间局部纤维 (p 处) -->
+  <g filter="url(#soft-shadow)">
+    <rect x="935" y="165" width="285" height="255" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+  </g>
+  <text x="955" y="194" font-size="14.5" font-weight="700" fill="#0f172a">Workspace Fibers at p (p处纤维)</text>
+  <line x1="950" y1="208" x2="1205" y2="208" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- 工作空间切空间 T_p W -->
+  <rect x="952" y="222" width="250" height="82" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="966" y="244" font-size="13.5" font-weight="700" fill="#065f46">工作空间切空间 T_p W</text>
+  <line x1="968" y1="278" x2="1062" y2="262" stroke="#059669" stroke-width="2.5" marker-end="url(#arrow-green)"/>
+  <text x="1072" y="274" font-size="13.5" font-weight="700" fill="#065f46">ṗ = J(q)q̇</text>
+  <text x="966" y="295" font-size="11.5" fill="#047857">(末端/压心线速度空间)</text>
+
+  <!-- 工作空间余切空间 T*_p W (Pullback 真正起点) -->
+  <rect x="952" y="320" width="250" height="86" rx="8" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.8"/>
+  <text x="966" y="342" font-size="13.5" font-weight="700" fill="#4c1d95">工作空间余切空间 T*_p W</text>
+  <line x1="968" y1="376" x2="1062" y2="360" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#arrow-purple)"/>
+  <text x="1072" y="372" font-size="13.5" font-weight="700" fill="#4c1d95">F ∈ ℝ²</text>
+  <text x="966" y="395" font-size="11.5" fill="#6d28d9">(接触反力 / 气动与推力点力)</text>
+
+  <!-- ==================== 6. 核心双向映射箭头（前推与拉回） ==================== -->
+  <!-- 前推箭头 Pushforward: T_q Q -> T_p W -->
+  <path d="M 375 182 Q 660 72 945 250" fill="none" stroke="#059669" stroke-width="2.6" marker-end="url(#arrow-green)"/>
+  <rect x="565" y="92" width="235" height="25" rx="6" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+  <text x="682" y="109" text-anchor="middle" font-size="12.5" font-weight="700" fill="#065f46">切映射前推 Pushforward: J(q)</text>
+
+  <!-- 拉回箭头 Pullback: T*_p W -> T*_q Q -->
+  <path d="M 948 366 Q 870 400 785 245" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="6 3" marker-end="url(#arrow-purple)"/>
+  <rect x="785" y="420" width="245" height="25" rx="6" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.2"/>
+  <text x="907" y="437" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">余切对偶拉回 Pullback: Jᵀ(q)</text>
+
+  <!-- 右侧工作空间纤维连接 -->
+  <line x1="1077" y1="420" x2="1077" y2="590" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+</svg>
