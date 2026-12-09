@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 680" width="1280" height="680" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+    <linearGradient id="bg-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="bg-green" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+    <linearGradient id="bg-purple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f3ff"/>
+      <stop offset="100%" stop-color="#ede9fe"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- 背景与顶部标题 -->
+  <rect width="1280" height="680" rx="16" fill="#ffffff"/>
+  <text x="640" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">2-DoF 滑块摆杆模型与双姿态惯性耦合对比</text>
+  <text x="640" y="61" text-anchor="middle" font-size="13" fill="#64748b">2-DoF Slider-Pendulum Model: Why Off-Diagonal Coupling M₁₂ = m₁ l_c sinθ Vanishes at θ = 0 and Peaks at θ = π/2</text>
+  <line x1="40" y1="74" x2="1240" y2="74" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- ==================== 左栏：一般姿态 θ 几何模型 ==================== -->
+  <g filter="url(#soft-shadow)">
+    <rect x="36" y="92" width="424" height="492" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+  <rect x="52" y="106" width="186" height="26" rx="6" fill="#dbeafe"/>
+  <text x="145" y="123" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">① 一般姿态 q = [y_b, θ]ᵀ</text>
+  <text x="248" y="123" font-size="12" fill="#475569">竖直滑块 + 铰接大腿</text>
+
+  <!-- 竖直滑轨 -->
+  <line x1="210" y1="152" x2="210" y2="395" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- 机身滑块 m0 -->
+  <rect x="150" y="192" width="120" height="58" rx="8" fill="url(#bg-blue)" stroke="#2563eb" stroke-width="2.4"/>
+  <text x="210" y="217" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e3a8a">机身滑块 m₀</text>
+  <text x="210" y="236" text-anchor="middle" font-size="11.5" fill="#1d4ed8">p₀ = [0, y_b]ᵀ</text>
+  <!-- y_b 向上箭头 -->
+  <line x1="124" y1="248" x2="124" y2="178" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrow-blue)"/>
+  <text x="108" y="216" text-anchor="end" font-size="13" font-weight="700" fill="#1d4ed8">y_b</text>
+
+  <!-- 髋关节铰链与摆杆 (θ ≈ 36°) -->
+  <line x1="210" y1="250" x2="294" y2="366" stroke="#059669" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="210" cy="250" r="7" fill="#ffffff" stroke="#d97706" stroke-width="3"/>
+  <!-- 质心点 p1 (中点附近) -->
+  <circle cx="264" cy="325" r="6" fill="#059669"/>
+  <text x="280" y="316" font-size="12" font-weight="700" fill="#065f46">大腿质心 p₁ (m₁, I₁)</text>
+  <text x="280" y="334" font-size="11" fill="#047857">[l_c sinθ, y_b - l_c cosθ]ᵀ</text>
+  <!-- 长度 l_c 标注 -->
+  <text x="246" y="286" font-size="12" font-weight="700" fill="#047857">l_c</text>
+  <!-- 夹角 θ 弧线 -->
+  <path d="M 210 315 A 65 65 0 0 0 248 302" fill="none" stroke="#d97706" stroke-width="2.2" marker-end="url(#arrow-amber)"/>
+  <text x="229" y="334" font-size="13" font-weight="700" fill="#b45309">θ</text>
+
+  <!-- 质心切线速度分解箭头 -->
+  <line x1="264" y1="325" x2="330" y2="277" stroke="#059669" stroke-width="2.4" marker-end="url(#arrow-green)"/>
+  <text x="336" y="274" font-size="11.5" font-weight="700" fill="#065f46">摆动切线速度</text>
+  <line x1="264" y1="325" x2="264" y2="277" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrow-purple)"/>
+  <text x="255" y="271" text-anchor="end" font-size="10.5" font-weight="700" fill="#6d28d9">竖直分量 ∝ sinθ</text>
+
+  <!-- 通用 2x2 质量矩阵卡片 -->
+  <rect x="54" y="424" width="388" height="142" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.8"/>
+  <text x="248" y="448" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">解析质量矩阵 M(q) ∈ ℝ²ˣ²</text>
+  <rect x="86" y="460" width="156" height="40" rx="5" fill="#dbeafe"/>
+  <text x="164" y="485" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">m₀ + m₁</text>
+  <rect x="250" y="460" width="156" height="40" rx="5" fill="#ede9fe"/>
+  <text x="328" y="485" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">m₁ l_c sinθ</text>
+  <rect x="86" y="506" width="156" height="40" rx="5" fill="#ede9fe"/>
+  <text x="164" y="531" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">m₁ l_c sinθ</text>
+  <rect x="250" y="506" width="156" height="40" rx="5" fill="#fef3c7"/>
+  <text x="328" y="531" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">I₁ + m₁ l_c²</text>
+
+  <!-- ==================== 中栏：姿态 A (θ = 0 完全解耦) ==================== -->
+  <g filter="url(#soft-shadow)">
+    <rect x="480" y="92" width="372" height="492" rx="12" fill="#f8fafc" stroke="#10b981" stroke-width="1.8"/>
+  </g>
+  <rect x="496" y="106" width="212" height="26" rx="6" fill="#d1fae5"/>
+  <text x="602" y="123" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">② 姿态 A：垂直下垂 θ = 0</text>
+  <text x="720" y="123" font-size="12" font-weight="700" fill="#059669">完全解耦！</text>
+
+  <!-- 滑轨与滑块 -->
+  <line x1="630" y1="152" x2="630" y2="395" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="576" y="192" width="108" height="52" rx="8" fill="url(#bg-blue)" stroke="#2563eb" stroke-width="2.2"/>
+  <text x="630" y="223" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">机身 m₀</text>
+  <!-- 垂直向下摆杆 -->
+  <line x1="630" y1="244" x2="630" y2="375" stroke="#059669" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="630" cy="244" r="6.5" fill="#ffffff" stroke="#d97706" stroke-width="2.8"/>
+  <circle cx="630" cy="332" r="6" fill="#059669"/>
+  <!-- 纯水平切线速度 + 直角符号 -->
+  <line x1="630" y1="332" x2="735" y2="332" stroke="#059669" stroke-width="2.8" marker-end="url(#arrow-green)"/>
+  <rect x="630" y="318" width="14" height="14" fill="none" stroke="#059669" stroke-width="1.6"/>
+  <text x="742" y="328" font-size="11.5" font-weight="700" fill="#065f46">纯水平起摆</text>
+  <text x="742" y="344" font-size="11" fill="#047857">(与 y_b 正交 90°)</text>
+  <text x="556" y="222" text-anchor="middle" font-size="11.5" font-weight="700" fill="#059669">不上下拽机身</text>
+
+  <!-- 对角矩阵卡片 -->
+  <rect x="502" y="424" width="328" height="142" rx="10" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.8"/>
+  <text x="666" y="448" text-anchor="middle" font-size="12.5" font-weight="700" fill="#065f46">sin(0) = 0 ⇒ 矩阵严格对角化</text>
+  <rect x="526" y="460" width="136" height="40" rx="5" fill="#dbeafe"/>
+  <text x="594" y="485" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">m₀ + m₁</text>
+  <rect x="670" y="460" width="136" height="40" rx="5" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="738" y="485" text-anchor="middle" font-size="14" font-weight="700" fill="#059669">0</text>
+  <rect x="526" y="506" width="136" height="40" rx="5" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="594" y="531" text-anchor="middle" font-size="14" font-weight="700" fill="#059669">0</text>
+  <rect x="670" y="506" width="136" height="40" rx="5" fill="#fef3c7"/>
+  <text x="738" y="531" text-anchor="middle" font-size="12.5" font-weight="700" fill="#92400e">I₁ + m₁ l_c²</text>
+
+  <!-- ==================== 右栏：姿态 B (θ = π/2 最强耦合) ==================== -->
+  <g filter="url(#soft-shadow)">
+    <rect x="872" y="92" width="372" height="492" rx="12" fill="#f8fafc" stroke="#7c3aed" stroke-width="1.8"/>
+  </g>
+  <rect x="888" y="106" width="224" height="26" rx="6" fill="#ede9fe"/>
+  <text x="1000" y="123" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">③ 姿态 B：水平伸出 θ = π/2</text>
+  <text x="1124" y="123" font-size="12" font-weight="700" fill="#7c3aed">最强耦合！</text>
+
+  <!-- 滑轨与滑块 -->
+  <line x1="978" y1="152" x2="978" y2="395" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="924" y="232" width="108" height="52" rx="8" fill="url(#bg-blue)" stroke="#2563eb" stroke-width="2.2"/>
+  <text x="978" y="263" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">机身 m₀</text>
+  <!-- 水平向右摆杆 -->
+  <line x1="978" y1="284" x2="1125" y2="284" stroke="#059669" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="978" cy="284" r="6.5" fill="#ffffff" stroke="#d97706" stroke-width="2.8"/>
+  <circle cx="1078" cy="284" r="6" fill="#059669"/>
+  <!-- 纯竖直向上起摆速度 + 向下反拽机身箭头 -->
+  <line x1="1078" y1="284" x2="1078" y2="188" stroke="#059669" stroke-width="2.8" marker-end="url(#arrow-green)"/>
+  <text x="1090" y="212" font-size="11.5" font-weight="700" fill="#065f46">纯竖直起摆</text>
+  <text x="1090" y="228" font-size="11" fill="#047857">(与 y_b 完全共线)</text>
+  <line x1="978" y1="284" x2="978" y2="365" stroke="#7c3aed" stroke-width="3" marker-end="url(#arrow-purple)"/>
+  <text x="1055" y="346" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5b21b6">直接竖直反拽机身！</text>
+
+  <!-- 最强耦合矩阵卡片 -->
+  <rect x="894" y="424" width="328" height="142" rx="10" fill="#ffffff" stroke="#a78bfa" stroke-width="1.8"/>
+  <text x="1058" y="448" text-anchor="middle" font-size="12.5" font-weight="700" fill="#5b21b6">sin(π/2) = 1 ⇒ 非对角耦合达峰值</text>
+  <rect x="918" y="460" width="136" height="40" rx="5" fill="#dbeafe"/>
+  <text x="986" y="485" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">m₀ + m₁</text>
+  <rect x="1062" y="460" width="136" height="40" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="1130" y="485" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">m₁ l_c (最大)</text>
+  <rect x="918" y="506" width="136" height="40" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="986" y="531" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">m₁ l_c (最大)</text>
+  <rect x="1062" y="506" width="136" height="40" rx="5" fill="#fef3c7"/>
+  <text x="1130" y="531" text-anchor="middle" font-size="12.5" font-weight="700" fill="#92400e">I₁ + m₁ l_c²</text>
+
+  <!-- ==================== 底部三项物理洞察 ==================== -->
+  <rect x="36" y="602" width="1208" height="58" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="640" y="626" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">三大物理验证：① 左上角 m₀+m₁ = 总平移质量 ｜ ② 右下角 I₁+m₁l_c² = 平行轴定理 ｜ ③ 非对角 m₁l_c sinθ = 摆动速度在 y 轴投影</text>
+  <text x="640" y="646" text-anchor="middle" font-size="11.5" fill="#1d4ed8">质量矩阵 M(q) 随姿态 q 动态变化：同一根腿，垂着摆不拽机身，平着摆狠拽机身</text>
+</svg>

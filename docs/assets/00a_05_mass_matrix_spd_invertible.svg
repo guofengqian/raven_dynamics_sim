@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 680" width="1280" height="680" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+    <linearGradient id="bg-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="bg-green" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+    <linearGradient id="bg-amber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+    <linearGradient id="bowl-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0.18"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- 背景与顶部标题 -->
+  <rect width="1280" height="680" rx="16" fill="#ffffff"/>
+  <text x="640" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">对称正定“动能碗 / 惯性椭圆”与切—余切空间度量同构桥</text>
+  <text x="640" y="61" text-anchor="middle" font-size="13" fill="#64748b">Symmetric Positive Definite (SPD) Energy Bowl &amp; Metric Isomorphism Between Tangent and Cotangent Spaces</text>
+  <line x1="40" y1="74" x2="1240" y2="74" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- ==================== 左半区：正定动能碗 vs 奇异塌陷 ==================== -->
+  <g filter="url(#soft-shadow)">
+    <rect x="36" y="92" width="600" height="564" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+  <rect x="52" y="106" width="244" height="26" rx="6" fill="#dbeafe"/>
+  <text x="174" y="123" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">① 正定二次型：向上开口的“动能碗”</text>
+  <text x="308" y="123" font-size="12" fill="#475569">T(q̇) = ½ q̇ᵀ M(q) q̇ &gt; 0 (∀ q̇ ≠ 0)</text>
+
+  <!-- 速度底平面网格与坐标轴 -->
+  <polygon points="105,392 365,356 565,412 305,448" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+  <line x1="335" y1="402" x2="532" y2="390" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <line x1="335" y1="402" x2="180" y2="432" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <line x1="335" y1="402" x2="335" y2="152" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <text x="540" y="395" font-size="12" font-weight="700" fill="#334155">q̇₁</text>
+  <text x="164" y="438" font-size="12" font-weight="700" fill="#334155">q̇₂</text>
+  <text x="348" y="164" font-size="12.5" font-weight="700" fill="#1d4ed8">动能 T (J)</text>
+
+  <!-- 抛物面动能碗轮廓 -->
+  <path d="M 190 218 Q 335 585 480 218" fill="url(#bowl-grad)" stroke="#2563eb" stroke-width="2.4"/>
+  <!-- 顶部截面：惯性椭圆 (Inertia Ellipse) -->
+  <ellipse cx="335" cy="218" rx="145" ry="44" fill="#eff6ff" fill-opacity="0.88" stroke="#2563eb" stroke-width="2.4"/>
+  <!-- 等动能内圈 -->
+  <ellipse cx="335" cy="306" rx="92" ry="26" fill="none" stroke="#60a5fa" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <!-- 主轴特征值标注 -->
+  <line x1="210" y1="226" x2="460" y2="210" stroke="#059669" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="312" y1="176" x2="358" y2="260" stroke="#7c3aed" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="488" y="212" font-size="12" font-weight="700" fill="#065f46">主轴 1: λ₁ &gt; 0</text>
+  <text x="488" y="232" font-size="12" font-weight="700" fill="#5b21b6">主轴 2: λ₂ &gt; 0</text>
+  <text x="335" y="205" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">等动能截面：惯性椭圆</text>
+  <!-- 碗底唯一零点 -->
+  <circle cx="335" cy="402" r="5.5" fill="#d97706"/>
+  <text x="352" y="422" font-size="11.5" font-weight="700" fill="#b45309">仅在 q̇ = 0 时 T = 0</text>
+
+  <!-- 底部对比框：奇异退化 (det(M)=0) 为什么物理上不可能 -->
+  <rect x="56" y="476" width="560" height="160" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.6"/>
+  <text x="74" y="500" font-size="13" font-weight="700" fill="#92400e">反证直觉：如果 M(q) 不可逆（det(M) = 0，存在 λ = 0）会怎样？</text>
+  <!-- 左侧小示意图：塌陷成沟槽 -->
+  <g transform="translate(82, 518)">
+    <path d="M 10 24 Q 65 92 120 24" fill="none" stroke="#d97706" stroke-width="2.4"/>
+    <path d="M 55 10 Q 110 78 165 10" fill="none" stroke="#d97706" stroke-width="2.4"/>
+    <line x1="10" y1="24" x2="55" y2="10" stroke="#d97706" stroke-width="1.6"/>
+    <line x1="120" y1="24" x2="165" y2="10" stroke="#d97706" stroke-width="1.6"/>
+    <line x1="65" y1="58" x2="110" y2="44" stroke="#dc2626" stroke-width="3" stroke-dasharray="4 2"/>
+    <text x="88" y="88" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c">碗底塌陷成沟槽 (T = 0 直线)</text>
+  </g>
+  <!-- 右侧文字解释 -->
+  <text x="278" y="534" font-size="12" fill="#78350f">• 意味着存在某个非零速度方向 q̇ ≠ 0，</text>
+  <text x="290" y="556" font-size="12" font-weight="700" fill="#b91c1c">  整只鸟在动，动能却恒等于 0！</text>
+  <text x="278" y="582" font-size="12" fill="#78350f">• 这在有质量的物理世界里绝不可能发生。</text>
+  <text x="278" y="608" font-size="12" font-weight="700" fill="#92400e">⇒ 因此所有特征值必严格大于 0，M 永远可逆！</text>
+
+  <!-- ==================== 右半区：切空间 ↔ 余切空间度量同构桥 ==================== -->
+  <g filter="url(#soft-shadow)">
+    <rect x="660" y="92" width="584" height="564" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+  <rect x="676" y="106" width="290" height="26" rx="6" fill="#d1fae5"/>
+  <text x="821" y="123" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">② 度量同构桥（呼应第 3 节切/余切总图）</text>
+
+  <!-- 左侧：切空间卡片 (绿色，加速度 q_ddot) -->
+  <g filter="url(#soft-shadow)">
+    <rect x="684" y="218" width="196" height="196" rx="12" fill="url(#bg-green)" stroke="#059669" stroke-width="2.2"/>
+  </g>
+  <text x="782" y="248" text-anchor="middle" font-size="15" font-weight="700" fill="#065f46">切空间 T_q Q</text>
+  <text x="782" y="268" text-anchor="middle" font-size="11.5" fill="#047857">(运动 / 加速度侧)</text>
+  <line x1="704" y1="282" x2="860" y2="282" stroke="#6ee7b7" stroke-width="1.2"/>
+  <text x="782" y="318" text-anchor="middle" font-size="20" font-weight="700" fill="#064e3b">q̈ ∈ ℝ⁶</text>
+  <text x="782" y="346" text-anchor="middle" font-size="12" fill="#047857">广义加速度向量</text>
+  <text x="782" y="370" text-anchor="middle" font-size="11" fill="#059669">[ẍ_b, ÿ_b, θ̈_b, θ̈₁, θ̈₂, θ̈₃]ᵀ</text>
+  <text x="782" y="396" text-anchor="middle" font-size="11" font-weight="600" fill="#065f46">单位: m/s², rad/s²</text>
+
+  <!-- 右侧：余切空间卡片 (橙色，净广义力) -->
+  <g filter="url(#soft-shadow)">
+    <rect x="1024" y="218" width="196" height="196" rx="12" fill="url(#bg-amber)" stroke="#d97706" stroke-width="2.2"/>
+  </g>
+  <text x="1122" y="248" text-anchor="middle" font-size="15" font-weight="700" fill="#92400e">余切空间 T*_q Q</text>
+  <text x="1122" y="268" text-anchor="middle" font-size="11.5" fill="#b45309">(力与力矩侧)</text>
+  <line x1="1044" y1="282" x2="1200" y2="282" stroke="#fcd34d" stroke-width="1.2"/>
+  <text x="1122" y="316" text-anchor="middle" font-size="16" font-weight="700" fill="#78350f">f_net ∈ ℝ⁶</text>
+  <text x="1122" y="344" text-anchor="middle" font-size="12.5" font-weight="700" fill="#92400e">τ − C(q,q̇)q̇ − G(q)</text>
+  <text x="1122" y="370" text-anchor="middle" font-size="11.5" fill="#b45309">用于产生加速度的净广义力</text>
+  <text x="1122" y="396" text-anchor="middle" font-size="11" font-weight="600" fill="#92400e">单位: N, N·m</text>
+
+  <!-- 上方桥：逆动力学 M(q) (左 -> 右) -->
+  <path d="M 886 254 Q 952 212 1018 254" fill="none" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow-blue)"/>
+  <rect x="888" y="160" width="128" height="48" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="952" y="180" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">逆动力学 (♭)</text>
+  <text x="952" y="198" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">f_net = M(q) q̈</text>
+
+  <!-- 下方桥：正动力学 M(q)^-1 (右 -> 左) -->
+  <path d="M 1018 378 Q 952 420 886 378" fill="none" stroke="#7c3aed" stroke-width="3" marker-end="url(#arrow-purple)"/>
+  <rect x="876" y="424" width="152" height="48" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+  <text x="952" y="444" text-anchor="middle" font-size="13" font-weight="700" fill="#4c1d95">正动力学 (♯)</text>
+  <text x="952" y="462" text-anchor="middle" font-size="12" font-weight="700" fill="#6d28d9">q̈ = M(q)⁻¹ f_net</text>
+
+  <!-- 底部逻辑闭环卡片 -->
+  <rect x="684" y="494" width="536" height="142" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.8"/>
+  <text x="952" y="520" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e3a8a">从物理定律到仿真可解的完整逻辑链（Stage 4 验收核心）</text>
+  <rect x="702" y="534" width="500" height="36" rx="7" fill="#eff6ff"/>
+  <text x="952" y="557" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1d4ed8">T &gt; 0 (正定) ⇒ λᵢ &gt; 0 ⇒ det(M) &gt; 0 ⇒ M(q)⁻¹ 永远存在</text>
+  <text x="952" y="596" text-anchor="middle" font-size="12" fill="#334155">• Stage 5（算电机力矩）：走上方蓝桥 M(q)，给定起飞轨迹 q̈ 反推所需力矩 τ</text>
+  <text x="952" y="618" text-anchor="middle" font-size="12" fill="#334155">• Stage 6（闭环仿真）：走下方紫桥 M(q)⁻¹，输入力矩 τ 唯一解出加速度 q̈</text>
+</svg>

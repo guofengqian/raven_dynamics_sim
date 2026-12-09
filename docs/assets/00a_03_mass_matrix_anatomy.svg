@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 700" width="1280" height="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+    <linearGradient id="bg-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="bg-amber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+    <linearGradient id="bg-purple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f3ff"/>
+      <stop offset="100%" stop-color="#ede9fe"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- 背景与顶部标题 -->
+  <rect width="1280" height="700" rx="16" fill="#ffffff"/>
+  <text x="640" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">6 × 6 质量矩阵 M(q) 物理解剖与 RAVEN 铰链惯性耦合</text>
+  <text x="640" y="61" text-anchor="middle" font-size="13" fill="#64748b">Physical Anatomy of M(q): Diagonal Self-Inertia vs. Off-Diagonal Inertial Coupling (第 i 行 = Σ Mᵢⱼ q̈ⱼ)</text>
+  <line x1="40" y1="74" x2="1240" y2="74" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- ==================== 左半区：6×6 质量矩阵物理解剖 ==================== -->
+  <g filter="url(#soft-shadow)">
+    <rect x="36" y="92" width="676" height="504" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+  <rect x="52" y="106" width="236" height="26" rx="6" fill="#dbeafe"/>
+  <text x="170" y="123" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">① 6 × 6 质量矩阵分块与量纲图谱</text>
+  <text x="302" y="123" font-size="12" fill="#475569">广义坐标 q = [x_b, y_b, θ_b, θ₁, θ₂, θ₃]ᵀ</text>
+
+  <!-- 矩阵网格起点 (148, 178)，每格 82×60，总宽 492，总高 360 -->
+  <!-- 列标签 -->
+  <g font-size="12.5" font-weight="700" fill="#334155" text-anchor="middle">
+    <text x="189" y="166">ẍ_b (1)</text>
+    <text x="271" y="166">ÿ_b (2)</text>
+    <text x="353" y="166">θ̈_b (3)</text>
+    <text x="435" y="166" fill="#6d28d9">θ̈₁ (4) ★</text>
+    <text x="517" y="166">θ̈₂ (5)</text>
+    <text x="599" y="166">θ̈₃ (6)</text>
+  </g>
+  <!-- 行标签 -->
+  <g font-size="12" font-weight="700" fill="#334155" text-anchor="end">
+    <text x="138" y="212">F_x (1)</text>
+    <text x="138" y="272">F_y (2)</text>
+    <text x="138" y="332">τ_b (3)</text>
+    <text x="138" y="392" fill="#b45309">τ₁ (4)</text>
+    <text x="138" y="452">τ₂ (5)</text>
+    <text x="138" y="512">τ₃ (6)</text>
+  </g>
+
+  <!-- 矩阵底色（全部淡紫耦合底色，再覆盖主对角线与零块） -->
+  <rect x="148" y="178" width="492" height="360" rx="6" fill="#f5f3ff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- M12, M21 正交零块 -->
+  <rect x="230" y="178" width="82" height="60" fill="#f1f5f9"/>
+  <rect x="148" y="238" width="82" height="60" fill="#f1f5f9"/>
+  <!-- 主对角线 M11, M22, M33 (蓝色机身/总平动) -->
+  <rect x="148" y="178" width="82" height="60" fill="#dbeafe"/>
+  <rect x="230" y="238" width="82" height="60" fill="#dbeafe"/>
+  <rect x="312" y="298" width="82" height="60" fill="#bfdbfe"/>
+  <!-- 主对角线 M44, M55, M66 (琥珀橙关节自惯量) -->
+  <rect x="394" y="358" width="82" height="60" fill="#fef3c7"/>
+  <rect x="476" y="418" width="82" height="60" fill="#fef3c7"/>
+  <rect x="558" y="478" width="82" height="60" fill="#fef3c7"/>
+
+  <!-- 网格线 -->
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="230" y1="178" x2="230" y2="538"/><line x1="312" y1="178" x2="312" y2="538"/>
+    <line x1="394" y1="178" x2="394" y2="538"/><line x1="476" y1="178" x2="476" y2="538"/>
+    <line x1="558" y1="178" x2="558" y2="538"/>
+    <line x1="148" y1="238" x2="640" y2="238"/><line x1="148" y1="298" x2="640" y2="298"/>
+    <line x1="148" y1="358" x2="640" y2="358"/><line x1="148" y1="418" x2="640" y2="418"/>
+    <line x1="148" y1="478" x2="640" y2="478"/>
+  </g>
+
+  <!-- 主对角线与零块文字 -->
+  <g text-anchor="middle" font-size="11.5" font-weight="700">
+    <text x="189" y="204" fill="#1e3a8a">M₁₁ = 0.76</text><text x="189" y="222" font-size="10.5" fill="#2563eb">总质量 (kg)</text>
+    <text x="271" y="213" fill="#94a3b8">0 (正交)</text>
+    <text x="189" y="273" fill="#94a3b8">0 (正交)</text>
+    <text x="271" y="264" fill="#1e3a8a">M₂₂ = 0.76</text><text x="271" y="282" font-size="10.5" fill="#2563eb">总质量 (kg)</text>
+    <text x="353" y="324" fill="#1e3a8a">M₃₃</text><text x="353" y="342" font-size="10" fill="#1d4ed8">俯仰自惯量</text>
+    <text x="435" y="384" fill="#92400e">M₄₄</text><text x="435" y="402" font-size="10" fill="#b45309">大腿+下肢</text>
+    <text x="517" y="444" fill="#92400e">M₅₅</text><text x="517" y="462" font-size="10" fill="#b45309">小腿+前爪</text>
+    <text x="599" y="504" fill="#92400e">M₆₆</text><text x="599" y="522" font-size="10" fill="#b45309">前爪自惯量</text>
+  </g>
+
+  <!-- 第 4 列高亮（思想实验：仅 θ̈₁ = 1） -->
+  <rect x="394" y="178" width="82" height="360" rx="4" fill="none" stroke="#7c3aed" stroke-width="2.6" stroke-dasharray="6 3"/>
+  <g text-anchor="middle" font-size="11" font-weight="700" fill="#5b21b6">
+    <text x="435" y="204">M₁₄</text><text x="435" y="220" font-size="9.5">水平拽力</text>
+    <text x="435" y="264">M₂₄</text><text x="435" y="280" font-size="9.5">竖直拽力</text>
+    <text x="435" y="324">M₃₄</text><text x="435" y="340" font-size="9.5">俯仰耦合矩</text>
+    <text x="435" y="452">M₅₄</text>
+    <text x="435" y="512">M₆₄</text>
+  </g>
+  <!-- 对称提示 -->
+  <text x="271" y="424" text-anchor="middle" font-size="11.5" font-weight="600" fill="#6d28d9">非对角块：Mᵢⱼ = Mⱼᵢ</text>
+  <text x="271" y="442" text-anchor="middle" font-size="10.5" fill="#7c3aed">平动↔转动耦合 (kg·m)</text>
+  <text x="558" y="268" text-anchor="middle" font-size="10.5" fill="#7c3aed">与左下对称</text>
+
+  <!-- 图例 -->
+  <g font-size="11.5" fill="#475569">
+    <rect x="148" y="556" width="14" height="14" rx="3" fill="#dbeafe" stroke="#2563eb"/><text x="168" y="567">机身/总平动自惯量</text>
+    <rect x="292" y="556" width="14" height="14" rx="3" fill="#fef3c7" stroke="#d97706"/><text x="312" y="567">关节自惯量 (kg·m²)</text>
+    <rect x="444" y="556" width="14" height="14" rx="3" fill="#f5f3ff" stroke="#7c3aed"/><text x="464" y="567">铰链惯性耦合项 Mᵢⱼ</text>
+  </g>
+
+  <!-- ==================== 右半区：RAVEN 铰链耦合思想实验 ==================== -->
+  <g filter="url(#soft-shadow)">
+    <rect x="734" y="92" width="510" height="504" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+  <rect x="750" y="106" width="248" height="26" rx="6" fill="#ede9fe"/>
+  <text x="874" y="123" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">② 思想实验：仅让大腿加速 θ̈₁ = 1</text>
+  <text x="1010" y="123" font-size="12" fill="#475569">（锁死其他坐标 q̈ⱼ = 0）</text>
+
+  <!-- 坐标系图标 (右手 x 向右, y 向上) -->
+  <g transform="translate(770, 215)">
+    <line x1="0" y1="0" x2="48" y2="0" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+    <line x1="0" y1="0" x2="0" y2="-48" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+    <text x="54" y="4" font-size="11.5" font-weight="700" fill="#334155">x (前)</text>
+    <text x="-8" y="-54" font-size="11.5" font-weight="700" fill="#334155">y (上)</text>
+  </g>
+
+  <!-- RAVEN 4 刚体侧视图 -->
+  <!-- 机身 (椭圆) -->
+  <ellipse cx="975" cy="242" rx="92" ry="38" fill="url(#bg-blue)" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="975" y="246" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">机身 (m₀ = 0.65 kg)</text>
+  <!-- 髋关节铰链 -->
+  <circle cx="965" cy="280" r="8" fill="#ffffff" stroke="#d97706" stroke-width="3"/>
+  <text x="920" y="295" font-size="11.5" font-weight="700" fill="#b45309">髋关节 θ₁</text>
+  <!-- 大腿 / 胫跗骨段 -->
+  <line x1="965" y1="280" x2="1032" y2="375" stroke="#059669" stroke-width="10" stroke-linecap="round"/>
+  <text x="1044" y="330" font-size="12" font-weight="700" fill="#065f46">大腿 (m₁)</text>
+  <!-- 膝关节与小腿 -->
+  <circle cx="1032" cy="375" r="6.5" fill="#ffffff" stroke="#475569" stroke-width="2.5"/>
+  <line x1="1032" y1="375" x2="972" y2="472" stroke="#d97706" stroke-width="8" stroke-linecap="round"/>
+  <text x="900" y="432" font-size="11.5" font-weight="700" fill="#92400e">小腿+后爪 (m₂)</text>
+  <!-- 踝关节与前爪 -->
+  <circle cx="972" cy="472" r="5.5" fill="#ffffff" stroke="#475569" stroke-width="2.5"/>
+  <line x1="972" y1="472" x2="1050" y2="472" stroke="#7c3aed" stroke-width="7" stroke-linecap="round"/>
+  <text x="1058" y="476" font-size="11.5" font-weight="700" fill="#5b21b6">前爪 (m₃)</text>
+
+  <!-- 驱动大腿加速弯箭头 (M44 自惯量) -->
+  <path d="M 998 312 A 40 40 0 0 0 1022 280" fill="none" stroke="#d97706" stroke-width="2.8" marker-end="url(#arrow-amber)"/>
+  <rect x="1034" y="264" width="186" height="42" rx="6" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.3"/>
+  <text x="1127" y="282" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400e">M₄₄ · θ̈₁ (自惯量力矩)</text>
+  <text x="1127" y="298" text-anchor="middle" font-size="10.5" fill="#b45309">带动整个下肢一起转动</text>
+
+  <!-- 铰链传递到机身的耦合力与俯仰力矩 (M14, M24, M34) -->
+  <line x1="965" y1="242" x2="862" y2="242" stroke="#7c3aed" stroke-width="2.8" marker-end="url(#arrow-purple)"/>
+  <text x="808" y="236" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5b21b6">M₁₄ (水平拽力)</text>
+  <line x1="975" y1="204" x2="975" y2="146" stroke="#7c3aed" stroke-width="2.8" marker-end="url(#arrow-purple)"/>
+  <text x="1044" y="162" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5b21b6">M₂₄ (竖直拽力)</text>
+  <path d="M 930 198 A 46 30 0 0 1 1018 198" fill="none" stroke="#7c3aed" stroke-width="2.4" stroke-dasharray="5 3" marker-end="url(#arrow-purple)"/>
+  <text x="875" y="184" text-anchor="middle" font-size="11" font-weight="700" fill="#6d28d9">M₃₄ (俯仰耦合矩)</text>
+
+  <!-- 右下解释卡片 -->
+  <rect x="756" y="512" width="466" height="68" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="989" y="534" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">左图紫色虚线第 4 列 ＝ 右图单关节加速产生的所有力/力矩</text>
+  <text x="989" y="554" text-anchor="middle" font-size="11.5" fill="#475569">猛蹬大腿时，刚体铰链会把惯性反力瞬间传到机身 (M₁₄, M₂₄, M₃₄)</text>
+  <text x="989" y="571" text-anchor="middle" font-size="11" fill="#64748b">以及下肢各关节 (M₅₄, M₆₄)，这就是非对角耦合项的物理本质</text>
+
+  <!-- ==================== 底部总结条 ==================== -->
+  <rect x="36" y="614" width="1208" height="64" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="640" y="640" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e3a8a">核心口诀：主对角线 Mᵢᵢ 看“自己加速多费劲”（自惯量），非对角线 Mᵢⱼ 看“别人加速怎么拽自己”（铰链耦合）</text>
+  <text x="640" y="662" text-anchor="middle" font-size="12" fill="#1d4ed8">并且因为作用与反作用对称，永远满足 Mᵢⱼ = Mⱼᵢ（大腿加速拽机身的系数 ＝ 机身加速拽大腿的系数）</text>
+</svg>

@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 474" width="1280" height="474" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <linearGradient id="bg-green" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfdf5"/><stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+    <linearGradient id="bg-amber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffbeb"/><stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- 背景与顶部标题 -->
+  <rect width="1280" height="474" rx="16" fill="#ffffff"/>
+  <text x="640" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">简化证明：质元越离散 → 转动惯量 I 越大 → 同力矩下角加速度 α 越小</text>
+  <line x1="40" y1="50" x2="1240" y2="50" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <g transform="translate(0, -46)">
+
+  <!-- ==================== 左卡：情况 A（质元离散度低，集中在 r） ==================== -->
+  <g filter="url(#soft-shadow)">
+    <rect x="36" y="112" width="588" height="340" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+  <rect x="52" y="126" width="446" height="26" rx="6" fill="#d1fae5"/>
+  <text x="275" y="143" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">情况 A：质元离散度低（集中在半径 r）⇒ 惯量小，加减速快</text>
+  <text x="510" y="143" font-size="12" font-weight="700" fill="#059669">(基准 1×)</text>
+
+  <!-- 左内白卡 -->
+  <rect x="52" y="164" width="556" height="272" rx="10" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.8"/>
+  <!-- 极简几何示意：转轴 O(216, 252)、相同力矩 τ、靠内质元 r、高速角加速长弧 α_A -->
+  <circle cx="216" cy="252" r="62" fill="none" stroke="#a7f3d0" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="74" y1="252" x2="358" y2="252" stroke="#94a3b8" stroke-width="5.5" stroke-linecap="round"/>
+  <circle cx="216" cy="252" r="7" fill="#ffffff" stroke="#334155" stroke-width="2.6"/>
+  <line x1="216" y1="220" x2="216" y2="290" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <path d="M 235 234 A 24 24 0 0 0 197 234" fill="none" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrow-blue)"/>
+  <text x="216" y="208" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1d4ed8">施加力矩 τ</text>
+  <!-- 角加速度长弧 α_A -->
+  <path d="M 284 226 A 72 72 0 0 0 162 204" fill="none" stroke="#059669" stroke-width="2.8" marker-end="url(#arrow-green)"/>
+  <text x="150" y="198" text-anchor="end" font-size="12" font-weight="700" fill="#065f46">角加速度 α_A</text>
+  <!-- 靠内质元 m (x=154, 278; 半径 62px) -->
+  <circle cx="154" cy="252" r="16" fill="url(#bg-green)" stroke="#059669" stroke-width="2.4"/>
+  <text x="154" y="257" text-anchor="middle" font-size="12" font-weight="700" fill="#065f46">m</text>
+  <circle cx="278" cy="252" r="16" fill="url(#bg-green)" stroke="#059669" stroke-width="2.4"/>
+  <text x="278" y="257" text-anchor="middle" font-size="12" font-weight="700" fill="#065f46">m</text>
+  <line x1="216" y1="292" x2="278" y2="292" stroke="#059669" stroke-width="1.8" marker-end="url(#arrow-green)"/>
+  <text x="247" y="311" text-anchor="middle" font-size="12" font-weight="700" fill="#047857">离散半径 r</text>
+
+  <!-- 右侧 3 步递进简化证明卡 -->
+  <rect x="382" y="180" width="210" height="40" rx="7" fill="#ecfdf5" stroke="#10b981" stroke-width="1.3"/>
+  <text x="487" y="205" text-anchor="middle" font-size="12" font-weight="700" fill="#065f46">① 离散度低：质元距轴 r</text>
+  <text x="487" y="233" text-anchor="middle" font-size="13" font-weight="700" fill="#059669">↓</text>
+  <rect x="382" y="238" width="210" height="42" rx="7" fill="#ecfdf5" stroke="#10b981" stroke-width="1.3"/>
+  <text x="487" y="257" text-anchor="middle" font-size="12" font-weight="700" fill="#065f46">② 算转动惯量 (I = Σmr²)</text>
+  <text x="487" y="274" text-anchor="middle" font-size="12" font-weight="700" fill="#047857">I_A = 2 m r²（基准 1×）</text>
+  <text x="487" y="293" text-anchor="middle" font-size="13" font-weight="700" fill="#059669">↓</text>
+  <rect x="382" y="298" width="210" height="44" rx="7" fill="#d1fae5" stroke="#059669" stroke-width="1.6"/>
+  <text x="487" y="317" text-anchor="middle" font-size="12" font-weight="700" fill="#065f46">③ 由相同力矩 τ = I·α 得：</text>
+  <text x="487" y="335" text-anchor="middle" font-size="12.5" font-weight="700" fill="#059669">α_A = τ / I_A（基准 100%）</text>
+
+  <!-- 底部角加速度视觉对比条（100%） -->
+  <text x="72" y="370" font-size="12" font-weight="700" fill="#065f46">相同力矩 τ 下的加减速能力（α = τ / I）：</text>
+  <rect x="72" y="382" width="516" height="28" rx="6" fill="url(#bg-green)" stroke="#059669" stroke-width="1.6"/>
+  <text x="330" y="401" text-anchor="middle" font-size="12.5" font-weight="700" fill="#065f46">角加速度 α_A = τ / I_A（100%，加速与刹车都极快！）</text>
+  <!-- ==================== 右卡：情况 B（总质量不变，离散度高，外扩至 2r） ==================== -->
+  <g filter="url(#soft-shadow)">
+    <rect x="656" y="112" width="588" height="340" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+  <rect x="672" y="126" width="464" height="26" rx="6" fill="#fef3c7"/>
+  <text x="904" y="143" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">情况 B：总质量不变，离散度高（外扩至 2r）⇒ 惯量 4×，难加减速</text>
+  <text x="1146" y="143" font-size="12" font-weight="700" fill="#d97706">(惯量 4×!)</text>
+
+  <!-- 右内白卡 -->
+  <rect x="672" y="164" width="556" height="272" rx="10" fill="#ffffff" stroke="#fbbf24" stroke-width="1.8"/>
+  <!-- 极简几何示意：转轴 O(836, 252)、相同力矩 τ、靠外质元 2r、低速角加速短弧 α_B = ¼ α_A -->
+  <circle cx="836" cy="252" r="118" fill="none" stroke="#fde68a" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="694" y1="252" x2="978" y2="252" stroke="#94a3b8" stroke-width="5.5" stroke-linecap="round"/>
+  <circle cx="836" cy="252" r="7" fill="#ffffff" stroke="#334155" stroke-width="2.6"/>
+  <line x1="836" y1="220" x2="836" y2="290" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <path d="M 855 234 A 24 24 0 0 0 817 234" fill="none" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrow-blue)"/>
+  <text x="836" y="208" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1d4ed8">相同力矩 τ</text>
+  <!-- 角加速度短弧 α_B -->
+  <path d="M 902 204 A 82 82 0 0 0 874 186" fill="none" stroke="#d97706" stroke-width="2.8" marker-end="url(#arrow-amber)"/>
+  <text x="910" y="188" font-size="11.5" font-weight="700" fill="#b45309">α_B = ¼ α_A</text>
+  <!-- 靠外质元 m (x=718, 954; 半径 118px) -->
+  <circle cx="718" cy="252" r="16" fill="url(#bg-amber)" stroke="#d97706" stroke-width="2.4"/>
+  <text x="718" y="257" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">m</text>
+  <circle cx="954" cy="252" r="16" fill="url(#bg-amber)" stroke="#d97706" stroke-width="2.4"/>
+  <text x="954" y="257" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">m</text>
+  <line x1="836" y1="292" x2="954" y2="292" stroke="#d97706" stroke-width="1.8" marker-end="url(#arrow-amber)"/>
+  <text x="895" y="311" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">离散半径 2r (2×)</text>
+
+  <!-- 右侧 3 步递进简化证明卡 -->
+  <rect x="1002" y="180" width="210" height="40" rx="7" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.3"/>
+  <text x="1107" y="205" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">① 离散度高：质元距轴 2r</text>
+  <text x="1107" y="233" text-anchor="middle" font-size="13" font-weight="700" fill="#d97706">↓</text>
+  <rect x="1002" y="238" width="210" height="42" rx="7" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.3"/>
+  <text x="1107" y="257" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">② 算转动惯量 (I = Σmr²)</text>
+  <text x="1107" y="274" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b45309">I_B = 2m(2r)² = 8mr² (4×!)</text>
+  <text x="1107" y="293" text-anchor="middle" font-size="13" font-weight="700" fill="#d97706">↓</text>
+  <rect x="1002" y="298" width="210" height="44" rx="7" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+  <text x="1107" y="317" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">③ 由相同力矩 τ = I·α 得：</text>
+  <text x="1107" y="335" text-anchor="middle" font-size="12.5" font-weight="700" fill="#d97706">α_B = τ / 4I_A = ¼ α_A (25%)</text>
+
+  <!-- 底部角加速度视觉对比条（25%） -->
+  <text x="692" y="370" font-size="12" font-weight="700" fill="#92400e">相同力矩 τ 下的加减速能力（α 仅剩 ¼）：</text>
+  <rect x="692" y="382" width="516" height="28" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="692" y="382" width="129" height="28" rx="6" fill="url(#bg-amber)" stroke="#d97706" stroke-width="1.6"/>
+  <text x="756" y="401" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">α_B = 25% α_A</text>
+  <text x="836" y="401" font-size="11.5" font-weight="600" fill="#b45309">← 惯量 4× ⇒ 加速与刹车减速均慢 4 倍！</text>
+
+  </g>
+
+  <!-- ==================== 底部工程法则单行条 ==================== -->
+  <rect x="36" y="420" width="1208" height="38" rx="9" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="640" y="444" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1d4ed8">RAVEN 轻量化黄金法则：电机全集中放在髋部、小腿/前爪做极轻 (0.04 / 0.02 kg)，减小离散度，摆腿加减速才最迅猛！</text>
+</svg>
