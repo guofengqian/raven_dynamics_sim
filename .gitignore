@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Outputs & logs
+*.log
+*.mp4
+*.gif

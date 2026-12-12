@@ -11,4 +11,4 @@
 2. **控制输入 (`tau_motor: np.ndarray`)**：
    - shape `(3,)`, 三个驱动关节的电机输出力矩 ($\text{N}\cdot\text{m}$)，后端内部统一乘以减速比 $N$。
 3. **MJCF 模型同步**：
-   - 后期创建 `assets/mujoco/raven.xml` 时，连杆质量、质心偏移与惯量必须与 `config/raven_params.yaml` 保持 100% 一致。
+   - 后期创建 `models/mujoco/raven.xml` 时，连杆质量、质心偏移与惯量必须与 `config/raven_params.yaml` 保持 100% 一致。

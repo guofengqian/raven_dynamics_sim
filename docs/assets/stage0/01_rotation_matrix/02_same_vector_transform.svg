@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" width="960" height="270" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/></marker>
+    <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/></marker>
+    <marker id="as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/></marker>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="112%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.07"/></filter>
+    <path id="va-d" d="M -4.2 0 L 4.2 0 L 1.8 -2 M 4.2 0 L 1.8 2" fill="none" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/>
+    <path id="va-a" d="M -4.2 0 L 4.2 0 L 1.8 -2 M 4.2 0 L 1.8 2" fill="none" stroke="#b45309" stroke-width="1.2" stroke-linecap="round"/>
+  </defs>
+  <rect width="960" height="270" rx="14" fill="#ffffff"/>
+  <text x="480" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">2. 算子的映射作用：将同一矢量坐标从 ℝ²<tspan dy="3" font-size="78%">B</tspan><tspan dy="-3"> 线性映射到 ℝ²</tspan><tspan dy="3" font-size="78%">A</tspan></text>
+  <line x1="28" y1="42" x2="932" y2="42" stroke="#e2e8f0" stroke-width="1.4"/>
+
+  <!-- 左：同一个几何矢量 p 在两套坐标系下读出两套坐标（附平行四边形法则） -->
+  <g filter="url(#sh)"><rect x="20" y="54" width="428" height="198" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/></g>
+  <rect x="30" y="64" width="408" height="178" rx="8" fill="#ffffff" stroke="#fbbf24" stroke-width="1.4"/>
+  <!-- 平行四边形合成淡色底与两条虚线边：O(176,202) -> Px(259,122) -> P(226,88) -> Py(143,168) -->
+  <polygon points="176,202 259,122 226,88 143,168" fill="#fef3c7" fill-opacity="0.38"/>
+  <line x1="246" y1="134" x2="259" y2="122" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="259" y1="122" x2="226" y2="88" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="143" y1="168" x2="226" y2="88" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <!-- 倾斜旧系 {A} 与新系 {B} 基矢 -->
+  <line x1="176" y1="202" x2="364" y2="163" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#as)"/>
+  <text x="380" y="165" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">x<tspan dy="3" font-size="78%">A</tspan></text>
+  <line x1="176" y1="202" x2="148" y2="76" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#as)"/>
+  <text x="146" y="74" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">y<tspan dy="3" font-size="78%">A</tspan></text>
+  <line x1="176" y1="202" x2="246" y2="134" stroke="#2563eb" stroke-width="2.4" marker-end="url(#ab)"/>
+  <text x="272" y="144" font-size="11" font-weight="700" fill="#1d4ed8">ê<tspan dy="3" font-size="78%">xB</tspan></text>
+  <line x1="176" y1="202" x2="108" y2="132" stroke="#059669" stroke-width="2.4" marker-end="url(#ag)"/>
+  <text x="96" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#065f46">ê<tspan dy="3" font-size="78%">yB</tspan></text>
+
+  <!-- 橙色粗实线：同一个几何矢量 p（平行四边形对角线） -->
+  <line x1="176" y1="202" x2="222" y2="94" stroke="#d97706" stroke-width="3.2" marker-end="url(#aa)"/>
+  <circle cx="226" cy="88" r="4.8" fill="#fef3c7" stroke="#d97706" stroke-width="2.2"/>
+  <text x="158" y="106" font-size="10.8" font-weight="700" fill="#b45309">同一矢量</text>
+  <text x="208" y="106" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">p</text>
+  <use href="#va-a" x="208" y="94"/>
+  <rect x="284" y="72" width="142" height="48" rx="6" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.3"/>
+  <text x="294" y="91" font-size="10.6" font-weight="700" fill="#1d4ed8">{B} 新系：(x<tspan dy="2.5" font-size="78%">B</tspan><tspan dy="-2.5">, y</tspan><tspan dy="2.5" font-size="78%">B</tspan><tspan dy="-2.5">)</tspan></text>
+  <text x="294" y="111" font-size="10.6" font-weight="700" fill="#334155">{A} 旧系：(x<tspan dy="2.5" font-size="78%">A</tspan><tspan dy="-2.5">, y</tspan><tspan dy="2.5" font-size="78%">A</tspan><tspan dy="-2.5">)</tspan></text>
+  <circle cx="176" cy="202" r="4.5" fill="#ffffff" stroke="#1e3a8a" stroke-width="2"/>
+  <text x="234" y="233" text-anchor="middle" font-size="10.6" font-weight="600" fill="#64748b">注：矢量位于线性空间，合成在几何上呈平行四边形法则</text>
+
+  <!-- 右：按第 1 节两列线性组合 -->
+  <g filter="url(#sh)"><rect x="468" y="54" width="472" height="198" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/></g>
+  <rect x="480" y="64" width="448" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <text x="496" y="96" font-size="12" font-weight="700" fill="#334155">同一矢量在新系分解：</text>
+  <text x="630" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">p</text>
+  <use href="#va-a" x="630" y="84"/>
+  <text x="644" y="96" font-size="13" font-weight="700" fill="#0f172a">= x<tspan dy="3" font-size="78%">B</tspan><tspan dy="-3">·ê</tspan><tspan dy="3" font-size="78%">xB</tspan><tspan dy="-3"> + y</tspan><tspan dy="3" font-size="78%">B</tspan><tspan dy="-3">·ê</tspan><tspan dy="3" font-size="78%">yB</tspan></text>
+
+  <rect x="480" y="128" width="448" height="54" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="496" y="160" font-size="12" font-weight="700" fill="#92400e">改用旧系 {A} 坐标：</text>
+  <text x="634" y="160" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">p</text>
+  <use href="#va-d" x="634" y="148"/>
+  <text x="641" y="163" font-size="9.5" font-weight="700" fill="#0f172a">A</text>
+  <text x="654" y="160" font-size="13.5" font-weight="700" fill="#0f172a">= [ ê<tspan dy="3" font-size="78%">xB</tspan><tspan dy="-3"> , ê</tspan><tspan dy="3" font-size="78%">yB</tspan><tspan dy="-3"> ]·</tspan></text>
+  <text x="748" y="160" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">p</text>
+  <use href="#va-d" x="748" y="148"/>
+  <text x="755" y="163" font-size="9.5" font-weight="700" fill="#0f172a">B</text>
+  <text x="768" y="160" font-size="13.5" font-weight="700" fill="#1d4ed8">= R(θ)·</text>
+  <text x="826" y="160" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1d4ed8">p</text>
+  <use href="#va-d" x="826" y="148"/>
+  <text x="833" y="163" font-size="9.5" font-weight="700" fill="#1d4ed8">B</text>
+
+  <rect x="480" y="192" width="448" height="48" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
+  <text x="704" y="221" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">结论：矢量本身未动，左乘 R(θ) 仅把坐标从 {B} 翻译到 {A}（新 → 旧）</text>
+</svg>

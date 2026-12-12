@@ -29,4 +29,4 @@ actuators:
 
 simulation:
   dt: 0.0005                    # 仿真时间步长 (s)
-  mujoco_xml_path: "assets/mujoco/raven.xml"
+  mujoco_xml_path: "models/mujoco/raven.xml"

@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <linearGradient id="bg-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/><stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="bg-green" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfdf5"/><stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+    <linearGradient id="bg-amber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffbeb"/><stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+    <linearGradient id="bg-purple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f3ff"/><stop offset="100%" stop-color="#ede9fe"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- 背景与顶部标题 -->
+  <rect width="1280" height="440" rx="16" fill="#ffffff"/>
+  <text x="640" y="36" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">转动惯量 I：加减速难度度量 (τ = I·α) 与 离散/偏心程度度量 (I = I<tspan dy="3" font-size="78%">c</tspan><tspan dy="-3"> + m·r</tspan><tspan dy="3" font-size="78%">c</tspan><tspan dy="-3">²)</tspan></text>
+  <line x1="40" y1="50" x2="1240" y2="50" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- ==================== 左栏 ①：刚体几何与受力模型 ==================== -->
+  <g filter="url(#soft-shadow)">
+    <rect x="28" y="66" width="412" height="354" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+  <rect x="42" y="80" width="384" height="26" rx="6" fill="#dbeafe"/>
+  <text x="234" y="97" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">① 刚体几何与受力模型（共同起点）</text>
+
+  <!-- 左内白卡 -->
+  <rect x="42" y="116" width="384" height="290" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6"/>
+  <!-- 透视转轴线（过铰链 O=(108, 240)） -->
+  <line x1="136" y1="196" x2="72" y2="300" stroke="#64748b" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arrow-slate)"/>
+  <text x="68" y="318" text-anchor="middle" font-size="11.5" font-weight="700" fill="#475569">转轴</text>
+  <!-- 刚体连杆轮廓 -->
+  <rect x="92" y="224" width="316" height="32" rx="16" fill="url(#bg-blue)" stroke="#93c5fd" stroke-width="1.8"/>
+  <!-- 铰链 O、力矩 τ -->
+  <path d="M 126 220 A 23 23 0 0 0 90 224" fill="none" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrow-blue)"/>
+  <text x="108" y="190" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">力矩 τ</text>
+  <!-- 矢量 r_c (O → C) -->
+  <line x1="116" y1="240" x2="212" y2="240" stroke="#7c3aed" stroke-width="3" marker-end="url(#arrow-purple)"/>
+  <text x="164" y="274" text-anchor="middle" font-size="12.5" font-weight="700" fill="#5b21b6">r<tspan dy="3" font-size="78%">c</tspan></text>
+  <path d="M 157 261 L 167 261 L 164 258.5 M 167 261 L 164 263.5" fill="none" stroke="#5b21b6" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- 矢量 r_i' (C → m_i) -->
+  <line x1="230" y1="240" x2="328" y2="240" stroke="#059669" stroke-width="3" marker-end="url(#arrow-green)"/>
+  <text x="279" y="216" text-anchor="middle" font-size="12.5" font-weight="700" fill="#065f46">r<tspan dy="3" font-size="78%">i</tspan><tspan dy="-3">'</tspan></text>
+  <path d="M 272 203 L 282 203 L 279 200.5 M 282 203 L 279 205.5" fill="none" stroke="#065f46" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- 铰链 O、质心 C、质元 m_i -->
+  <circle cx="108" cy="240" r="7" fill="#ffffff" stroke="#d97706" stroke-width="2.6"/>
+  <text x="88" y="244" text-anchor="end" font-size="11.5" font-weight="700" fill="#b45309">O</text>
+  <circle cx="222" cy="240" r="6.5" fill="#1e3a8a"/>
+  <text x="222" y="216" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e3a8a">质心 C</text>
+  <circle cx="338" cy="240" r="10.5" fill="url(#bg-green)" stroke="#059669" stroke-width="2.2"/>
+  <text x="338" y="244" text-anchor="middle" font-size="10.5" font-weight="700" fill="#065f46">m<tspan dy="3" font-size="78%">i</tspan></text>
+  <!-- 切向力 F_i = m_i·r_i·α -->
+  <line x1="338" y1="229" x2="338" y2="164" stroke="#d97706" stroke-width="2.6" marker-end="url(#arrow-amber)"/>
+  <text x="338" y="152" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b45309">F<tspan dy="3" font-size="78%">i</tspan><tspan dy="-3"> = m</tspan><tspan dy="3" font-size="78%">i</tspan><tspan dy="-3">·r</tspan><tspan dy="3" font-size="78%">i</tspan><tspan dy="-3">·α</tspan></text>
+  <!-- 下方总位置矢量 r_i = r_c + r_i' -->
+  <line x1="108" y1="300" x2="334" y2="300" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arrow-blue)"/>
+  <line x1="108" y1="292" x2="108" y2="308" stroke="#2563eb" stroke-width="1.5"/>
+  <line x1="338" y1="252" x2="338" y2="308" stroke="#93c5fd" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <text x="222" y="324" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1d4ed8">r<tspan dy="3" font-size="78%">i</tspan><tspan dy="-3">  =  r</tspan><tspan dy="3" font-size="78%">c</tspan><tspan dy="-3">  +  r</tspan><tspan dy="3" font-size="78%">i</tspan><tspan dy="-3">'</tspan></text>
+  <path d="M 183 311 L 193 311 L 190 308.5 M 193 311 L 190 313.5" fill="none" stroke="#1d4ed8" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M 218 311 L 228 311 L 225 308.5 M 228 311 L 225 313.5" fill="none" stroke="#1d4ed8" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M 251 311 L 261 311 L 258 308.5 M 261 311 L 258 313.5" fill="none" stroke="#1d4ed8" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- 底部质心定义提示条 -->
+  <rect x="60" y="352" width="348" height="40" rx="7" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.3"/>
+  <text x="234" y="377" text-anchor="middle" font-size="12" font-weight="700" fill="#5b21b6">质心定义：Σ m<tspan dy="3" font-size="78%">i</tspan><tspan dy="-3">·r</tspan><tspan dy="3" font-size="78%">i</tspan><tspan dy="-3">' = 0（用于消去交叉项）</tspan></text>
+  <path d="M 218 364 L 228 364 L 225 361.5 M 228 364 L 225 366.5" fill="none" stroke="#5b21b6" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- ==================== 中栏 ②：动力学度量（加减速难度） ==================== -->
+  <g filter="url(#soft-shadow)">
+    <rect x="460" y="66" width="360" height="354" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+  <rect x="474" y="80" width="332" height="26" rx="6" fill="#fef3c7"/>
+  <text x="640" y="97" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">② 动力学度量：刚体加减速难度</text>
+
+  <!-- 中内白卡 -->
+  <rect x="474" y="116" width="332" height="290" rx="10" fill="#ffffff" stroke="#fbbf24" stroke-width="1.6"/>
+  <!-- 质元力矩求和推导 -->
+  <rect x="490" y="132" width="300" height="94" rx="8" fill="#eff6ff" stroke="#60a5fa" stroke-width="1.4"/>
+  <text x="640" y="152" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4ed8">总力矩 = 各质元力矩之和（α = d²θ/dt²）</text>
+  <text x="640" y="177" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">τ = Σ F<tspan dy="3" font-size="78%">i</tspan><tspan dy="-3">·r</tspan><tspan dy="3" font-size="78%">i</tspan><tspan dy="-3"> = Σ (m</tspan><tspan dy="3" font-size="78%">i</tspan><tspan dy="-3">·r</tspan><tspan dy="3" font-size="78%">i</tspan><tspan dy="-3">·α)·r</tspan><tspan dy="3" font-size="78%">i</tspan></text>
+  <text x="640" y="205" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1d4ed8">= ( Σ m<tspan dy="3" font-size="78%">i</tspan><tspan dy="-3">·r</tspan><tspan dy="3" font-size="78%">i</tspan><tspan dy="-3">² )·α  =  I · α</tspan></text>
+
+  <text x="640" y="246" text-anchor="middle" font-size="14" font-weight="700" fill="#d97706">↓</text>
+
+  <!-- 此消彼长核心关系卡 -->
+  <rect x="490" y="254" width="300" height="58" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.6"/>
+  <text x="640" y="278" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e">α = τ / I（同力矩下此消彼长）</text>
+  <text x="640" y="300" text-anchor="middle" font-size="11.5" font-weight="600" fill="#b45309">I 直接度量了刚体加速或刹车的难度</text>
+
+  <!-- 视觉直观对比条 -->
+  <rect x="490" y="328" width="300" height="26" rx="6" fill="url(#bg-green)" stroke="#059669" stroke-width="1.4"/>
+  <text x="640" y="346" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065f46">I 小  ⇒  角加速度 α 大（易加减速）</text>
+  <rect x="490" y="364" width="300" height="26" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="490" y="364" width="114" height="26" rx="6" fill="url(#bg-amber)" stroke="#d97706" stroke-width="1.4"/>
+  <text x="547" y="382" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">I 大 ⇒ α 小</text>
+  <text x="698" y="382" text-anchor="middle" font-size="11" font-weight="600" fill="#b45309">← 同力矩难加减速！</text>
+  <!-- ==================== 右栏 ③：几何度量（离散程度 + 偏心程度） ==================== -->
+  <g filter="url(#soft-shadow)">
+    <rect x="840" y="66" width="412" height="354" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+  <rect x="854" y="80" width="384" height="26" rx="6" fill="#ede9fe"/>
+  <text x="1046" y="97" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">③ 几何度量：质元离散程度 + 转轴偏心程度</text>
+
+  <!-- 右内白卡 -->
+  <rect x="854" y="116" width="384" height="290" rx="10" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.6"/>
+  <!-- 矢量分解求和推导卡 -->
+  <rect x="870" y="132" width="352" height="84" rx="8" fill="#f5f3ff" stroke="#a78bfa" stroke-width="1.4"/>
+  <text x="1046" y="152" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5b21b6">代入矢量分解 r<tspan dy="3" font-size="78%">i</tspan><tspan dy="-3"> = r</tspan><tspan dy="3" font-size="78%">c</tspan><tspan dy="-3"> + r</tspan><tspan dy="3" font-size="78%">i</tspan><tspan dy="-3">' 求和（交叉项归零）</tspan></text>
+  <text x="1046" y="177" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">I = Σ m<tspan dy="3" font-size="78%">i</tspan><tspan dy="-3">·(r</tspan><tspan dy="3" font-size="78%">c</tspan><tspan dy="-3">² + r</tspan><tspan dy="3" font-size="78%">i</tspan><tspan dy="-3">'² + 2·r</tspan><tspan dy="3" font-size="78%">c</tspan><tspan dy="-3">·r</tspan><tspan dy="3" font-size="78%">i</tspan><tspan dy="-3">')</tspan></text>
+  <text x="1046" y="203" text-anchor="middle" font-size="13.5" font-weight="700" fill="#5b21b6">=  I<tspan dy="3" font-size="78%">c</tspan><tspan dy="-3">  +  m·r</tspan><tspan dy="3" font-size="78%">c</tspan><tspan dy="-3">²</tspan></text>
+
+  <!-- 左绿卡：质元离散程度 -->
+  <rect x="870" y="228" width="170" height="96" rx="8" fill="url(#bg-green)" stroke="#059669" stroke-width="1.5"/>
+  <text x="955" y="250" text-anchor="middle" font-size="12" font-weight="700" fill="#065f46">质元离散程度</text>
+  <text x="955" y="274" text-anchor="middle" font-size="13" font-weight="700" fill="#047857">I<tspan dy="3" font-size="78%">c</tspan><tspan dy="-3"> = Σ m</tspan><tspan dy="3" font-size="78%">i</tspan><tspan dy="-3">·r</tspan><tspan dy="3" font-size="78%">i</tspan><tspan dy="-3">'²</tspan></text>
+  <text x="955" y="297" text-anchor="middle" font-size="11" fill="#059669">质元越分散 (r<tspan dy="3" font-size="78%">i</tspan><tspan dy="-3">' ↑)</tspan></text>
+  <text x="955" y="314" text-anchor="middle" font-size="11" font-weight="700" fill="#065f46">⇒ 自转惯量 I<tspan dy="3" font-size="78%">c</tspan><tspan dy="-3"> 暴增</tspan></text>
+
+  <!-- 右紫卡：转轴偏心程度 -->
+  <rect x="1052" y="228" width="170" height="96" rx="8" fill="url(#bg-purple)" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="1137" y="250" text-anchor="middle" font-size="12" font-weight="700" fill="#4c1d95">转轴偏心程度</text>
+  <text x="1137" y="274" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">m · r<tspan dy="3" font-size="78%">c</tspan><tspan dy="-3">²</tspan></text>
+  <text x="1137" y="297" text-anchor="middle" font-size="11" fill="#6d28d9">转轴离质心越远 (r<tspan dy="3" font-size="78%">c</tspan><tspan dy="-3"> ↑)</tspan></text>
+  <text x="1137" y="314" text-anchor="middle" font-size="11" font-weight="700" fill="#4c1d95">⇒ 偏心项 m·r<tspan dy="3" font-size="78%">c</tspan><tspan dy="-3">² 暴增</tspan></text>
+
+  <!-- 底部 RAVEN 大腿 64% 实测条 -->
+  <rect x="870" y="338" width="352" height="54" rx="8" fill="#eff6ff" stroke="#60a5fa" stroke-width="1.4"/>
+  <text x="1046" y="359" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e3a8a">RAVEN 大腿实测（m = 0.05 kg, r<tspan dy="3" font-size="78%">c</tspan><tspan dy="-3"> = 0.06 m）：</tspan></text>
+  <text x="1046" y="381" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4ed8">m·r<tspan dy="3" font-size="78%">c</tspan><tspan dy="-3">² = 0.00018 占总惯量 64%（对应 M₂₂ = I</tspan><tspan dy="3" font-size="78%">c</tspan><tspan dy="-3"> + m·r</tspan><tspan dy="3" font-size="78%">c</tspan><tspan dy="-3">²）</tspan></text>
+</svg>

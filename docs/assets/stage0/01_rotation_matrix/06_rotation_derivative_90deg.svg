@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" width="960" height="270" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/></marker>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="112%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.07"/></filter>
+    <path id="va-d" d="M -4.2 0 L 4.2 0 L 1.8 -2 M 4.2 0 L 1.8 2" fill="none" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/>
+    <path id="va-r" d="M -4.2 0 L 4.2 0 L 1.8 -2 M 4.2 0 L 1.8 2" fill="none" stroke="#b91c1c" stroke-width="1.2" stroke-linecap="round"/>
+  </defs>
+  <rect width="960" height="270" rx="14" fill="#ffffff"/>
+  <text x="480" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">6. 参数化算子的导数：dR/dθ = S·R(θ) = R(θ + 90°)</text>
+  <line x1="28" y1="42" x2="932" y2="42" stroke="#e2e8f0" stroke-width="1.4"/>
+
+  <!-- 左：单位圆上 ê_xB、ê_yB 旋转 dθ 后的切向导数方向（严格 90°） -->
+  <g filter="url(#sh)"><rect x="20" y="54" width="428" height="198" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/></g>
+  <rect x="30" y="64" width="408" height="178" rx="8" fill="#ffffff" stroke="#fca5a5" stroke-width="1.4"/>
+  <!-- 单位圆 -->
+  <circle cx="226" cy="162" r="72" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <!-- ê_xB（沿 -30°）与它的导数 dê_xB/dθ = +ê_yB（沿 -120° 切线） -->
+  <line x1="226" y1="162" x2="288" y2="126" stroke="#2563eb" stroke-width="2.6" marker-end="url(#ab)"/>
+  <text x="314" y="138" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4ed8">ê<tspan dy="3" font-size="78%">xB</tspan></text>
+  <line x1="288" y1="126" x2="262" y2="82" stroke="#dc2626" stroke-width="2.4" marker-end="url(#ar)"/>
+  <text x="342" y="88" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c">dê<tspan dy="2.5" font-size="78%">xB</tspan><tspan dy="-2.5">/dθ = +ê</tspan><tspan dy="2.5" font-size="78%">yB</tspan></text>
+  <!-- ê_yB（沿 -120°）与它的导数 dê_yB/dθ = -ê_xB（沿 +150° 切线） -->
+  <line x1="226" y1="162" x2="190" y2="100" stroke="#059669" stroke-width="2.6" marker-end="url(#ag)"/>
+  <text x="192" y="88" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065f46">ê<tspan dy="3" font-size="78%">yB</tspan></text>
+  <line x1="190" y1="100" x2="146" y2="126" stroke="#dc2626" stroke-width="2.4" marker-end="url(#ar)"/>
+  <text x="98" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c">dê<tspan dy="2.5" font-size="78%">yB</tspan><tspan dy="-2.5">/dθ = −ê</tspan><tspan dy="2.5" font-size="78%">xB</tspan></text>
+  <circle cx="226" cy="162" r="4" fill="#0f172a"/>
+  <text x="226" y="232" text-anchor="middle" font-size="10.8" font-weight="600" fill="#475569">单位基矢模长恒为 1 ⇒ 导数只能沿切线（严格 ⊥ 自身）</text>
+
+  <!-- 右：逐列求导与速度垂直推论 -->
+  <g filter="url(#sh)"><rect x="468" y="54" width="472" height="198" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/></g>
+  <rect x="480" y="64" width="448" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <text x="704" y="96" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">dR(θ)/dθ = [ dê<tspan dy="3" font-size="78%">xB</tspan><tspan dy="-3">/dθ , dê</tspan><tspan dy="3" font-size="78%">yB</tspan><tspan dy="-3">/dθ ] = [ ê</tspan><tspan dy="3" font-size="78%">yB</tspan><tspan dy="-3"> , −ê</tspan><tspan dy="3" font-size="78%">xB</tspan><tspan dy="-3"> ]</tspan></text>
+
+  <rect x="480" y="128" width="448" height="52" rx="8" fill="#fef2f2" stroke="#f87171" stroke-width="1.5"/>
+  <text x="704" y="159" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">dR(θ)/dθ = S·R(θ) = R(θ + 90°)   （S = [ 0, −1 ; 1, 0 ]）</text>
+
+  <rect x="480" y="190" width="448" height="50" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.4"/>
+  <text x="506" y="220" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">v</text>
+  <use href="#va-d" x="506" y="208"/><text x="513" y="223" font-size="9" font-weight="700" fill="#0f172a">A</text>
+  <text x="526" y="220" font-size="12.5" font-weight="700" fill="#0f172a">= d(R·</text>
+  <text x="574" y="220" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">p</text>
+  <use href="#va-d" x="574" y="208"/><text x="580" y="223" font-size="9" font-weight="700" fill="#0f172a">B</text>
+  <text x="590" y="220" font-size="12.5" font-weight="700" fill="#0f172a">)/dt = ω·R(θ + 90°)·</text>
+  <text x="734" y="220" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">p</text>
+  <use href="#va-d" x="734" y="208"/><text x="740" y="223" font-size="9" font-weight="700" fill="#0f172a">B</text>
+  <text x="756" y="220" font-size="12.5" font-weight="700" fill="#b91c1c">⊥</text>
+  <text x="780" y="220" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">p</text>
+  <use href="#va-r" x="780" y="208"/><text x="787" y="223" font-size="9" font-weight="700" fill="#b91c1c">A</text>
+</svg>

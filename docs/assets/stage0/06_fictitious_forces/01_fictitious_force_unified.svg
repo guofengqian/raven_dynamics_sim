@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 520" width="1280" height="520" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <linearGradient id="bg-amber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff7ed"/><stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <linearGradient id="bg-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/><stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="bg-red" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef2f2"/><stop offset="100%" stop-color="#fee2e2"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <!-- 可复用纯 SVG 矢量顶箭头（中心对齐 x=0，高 4px，宽 9px） -->
+    <path id="va-dark" d="M -4.5 0 L 4.5 0 L 2 -2 M 4.5 0 L 2 2" fill="none" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/>
+    <path id="va-green" d="M -4.5 0 L 4.5 0 L 2 -2 M 4.5 0 L 2 2" fill="none" stroke="#065f46" stroke-width="1.2" stroke-linecap="round"/>
+    <path id="va-green2" d="M -4.5 0 L 4.5 0 L 2 -2 M 4.5 0 L 2 2" fill="none" stroke="#15803d" stroke-width="1.2" stroke-linecap="round"/>
+    <path id="va-amber" d="M -4.5 0 L 4.5 0 L 2 -2 M 4.5 0 L 2 2" fill="none" stroke="#b45309" stroke-width="1.2" stroke-linecap="round"/>
+    <path id="va-amber2" d="M -4.5 0 L 4.5 0 L 2 -2 M 4.5 0 L 2 2" fill="none" stroke="#9a3412" stroke-width="1.2" stroke-linecap="round"/>
+    <path id="va-blue" d="M -4.5 0 L 4.5 0 L 2 -2 M 4.5 0 L 2 2" fill="none" stroke="#1d4ed8" stroke-width="1.2" stroke-linecap="round"/>
+    <path id="va-blue2" d="M -4.5 0 L 4.5 0 L 2 -2 M 4.5 0 L 2 2" fill="none" stroke="#1e40af" stroke-width="1.2" stroke-linecap="round"/>
+    <path id="va-red" d="M -4.5 0 L 4.5 0 L 2 -2 M 4.5 0 L 2 2" fill="none" stroke="#b91c1c" stroke-width="1.2" stroke-linecap="round"/>
+    <path id="va-red2" d="M -4.5 0 L 4.5 0 L 2 -2 M 4.5 0 L 2 2" fill="none" stroke="#991b1b" stroke-width="1.2" stroke-linecap="round"/>
+  </defs>
+
+  <!-- 背景与顶部主标题 -->
+  <rect width="1280" height="520" rx="16" fill="#ffffff"/>
+  <text x="640" y="36" text-anchor="middle" font-size="20.5" font-weight="700" fill="#0f172a">机身旋转系 {B} 极坐标 (r, θ<tspan dy="3" font-size="78%">1</tspan><tspan dy="-3">) 统一推导：位移对时间 t 两次求导 → 三大假想力</tspan></text>
+  <line x1="40" y1="50" x2="1240" y2="50" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- ==================== 左栏 ①：极坐标几何模型 ==================== -->
+  <g filter="url(#soft-shadow)">
+    <rect x="24" y="64" width="376" height="440" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+  <rect x="36" y="78" width="352" height="26" rx="6" fill="#dbeafe"/>
+  <text x="212" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">① 机身旋转系 {B} 极坐标模型 (r, θ<tspan dy="3" font-size="78%">1</tspan><tspan dy="-3">)</tspan></text>
+
+  <!-- 左栏几何白卡 -->
+  <rect x="36" y="112" width="352" height="308" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6"/>
+  <!-- 惯性水平参考轴 -->
+  <line x1="118" y1="366" x2="364" y2="366" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow-slate)"/>
+  <text x="342" y="388" text-anchor="middle" font-size="11" font-weight="600" fill="#64748b">惯性水平轴</text>
+
+  <!-- RAVEN 机身 {B} 轮廓与主轴（仰角 θ_b = 20°） -->
+  <line x1="118" y1="366" x2="68" y2="384" stroke="#93c5fd" stroke-width="12" stroke-linecap="round"/>
+  <line x1="118" y1="366" x2="68" y2="384" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+  <text x="72" y="352" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4ed8">机身 {B}</text>
+  <line x1="118" y1="366" x2="328" y2="289" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arrow-blue)"/>
+  <text x="378" y="278" text-anchor="end" font-size="11.5" font-weight="700" fill="#1d4ed8">机身轴 {B} (ω<tspan dy="3" font-size="78%">b</tspan><tspan dy="-3">)</tspan></text>
+  <use href="#va-blue" x="362.4" y="266"/>
+
+  <!-- 三段错开的角度弧 -->
+  <path d="M 190 366 A 72 72 0 0 0 186 341" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="208" y="356" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4ed8">θ<tspan dy="3" font-size="78%">b</tspan></text>
+  <path d="M 208 333 A 96 96 0 0 0 173 287" fill="none" stroke="#059669" stroke-width="1.8"/>
+  <text x="210" y="304" text-anchor="middle" font-size="11.5" font-weight="700" fill="#047857">θ<tspan dy="3" font-size="78%">1</tspan></text>
+  <path d="M 270 366 A 152 152 0 0 0 205 241" fill="none" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="314" y="330" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6d28d9">θ = θ<tspan dy="3" font-size="78%">b</tspan><tspan dy="-3"> + θ</tspan><tspan dy="3" font-size="78%">1</tspan></text>
+
+  <!-- 腿位矢 r（O → m）与髋关节 O -->
+  <line x1="118" y1="366" x2="234" y2="200" stroke="#059669" stroke-width="3" marker-end="url(#arrow-green)"/>
+  <text x="158" y="274" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">r</text>
+  <use href="#va-green" x="158" y="261"/>
+  <circle cx="118" cy="366" r="6.5" fill="#ffffff" stroke="#d97706" stroke-width="2.6"/>
+  <text x="118" y="396" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b45309">髋关节 O</text>
+
+  <!-- 质点 m 与极坐标正交单位基矢 ê_r, ê_θ -->
+  <line x1="240" y1="192" x2="268" y2="153" stroke="#d97706" stroke-width="2.4" marker-end="url(#arrow-amber)"/>
+  <text x="288" y="156" text-anchor="middle" font-size="12.5" font-weight="700" fill="#b45309">ê<tspan dy="3" font-size="78%">r</tspan></text>
+  <line x1="240" y1="192" x2="201" y2="164" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arrow-red)"/>
+  <text x="180" y="166" text-anchor="middle" font-size="12.5" font-weight="700" fill="#b91c1c">ê<tspan dy="3" font-size="78%">θ</tspan></text>
+  <circle cx="240" cy="192" r="7.5" fill="#d1fae5" stroke="#059669" stroke-width="2.4"/>
+  <text x="292" y="197" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065f46">腿质点 m</text>
+
+  <!-- 底部基矢求导规则卡 -->
+  <rect x="36" y="428" width="352" height="64" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="54" y="452" font-size="11.5" font-weight="700" fill="#0f172a">位矢  r = r·ê<tspan dy="3" font-size="78%">r</tspan><tspan dy="-3">    |    总角速度 ω = ω</tspan><tspan dy="3" font-size="78%">b</tspan><tspan dy="-3"> + ω</tspan><tspan dy="3" font-size="78%">1</tspan></text>
+  <use href="#va-dark" x="86" y="439"/>
+  <text x="54" y="477" font-size="11.2" font-weight="600" fill="#334155">基矢求导：dê<tspan dy="3" font-size="78%">r</tspan><tspan dy="-3">/dt = ω·ê</tspan><tspan dy="3" font-size="78%">θ</tspan><tspan dy="-3"> ，dê</tspan><tspan dy="3" font-size="78%">θ</tspan><tspan dy="-3">/dt = −ω·ê</tspan><tspan dy="3" font-size="78%">r</tspan></text>
+
+  <!-- ==================== 中栏 ②：对时间 t 连续求导两次 ==================== -->
+  <g filter="url(#soft-shadow)">
+    <rect x="420" y="64" width="468" height="440" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+  <rect x="432" y="78" width="444" height="26" rx="6" fill="#dcfce7"/>
+  <text x="654" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#166534">② 位移对时间 t 连续求导两次（叉积式 + 极坐标式）</text>
+
+  <!-- Step 1 卡片 -->
+  <rect x="432" y="112" width="444" height="116" rx="10" fill="#ffffff" stroke="#86efac" stroke-width="1.6"/>
+  <text x="446" y="134" font-size="11.5" font-weight="700" fill="#15803d">Step 1：对时间 t 第 1 次求导（绝对速度 v = dr / dt）</text>
+  <use href="#va-green2" x="652.1" y="122"/><use href="#va-green2" x="679.3" y="122"/>
+  <text x="654" y="164" text-anchor="middle" font-size="13.8" font-weight="700" fill="#0f172a">v  =  (v<tspan dy="3" font-size="78%">r</tspan><tspan dy="-3">·ê</tspan><tspan dy="3" font-size="78%">r</tspan><tspan dy="-3"> + r·ω</tspan><tspan dy="3" font-size="78%">1</tspan><tspan dy="-3">·ê</tspan><tspan dy="3" font-size="78%">θ</tspan><tspan dy="-3">)  +  (r·ω</tspan><tspan dy="3" font-size="78%">b</tspan><tspan dy="-3">·ê</tspan><tspan dy="3" font-size="78%">θ</tspan><tspan dy="-3">)</tspan></text>
+  <use href="#va-dark" x="542.8" y="151"/>
+  <circle cx="450" cy="188" r="4" fill="#059669"/>
+  <text x="462" y="192" font-size="11.2" font-weight="600" fill="#065f46">v<tspan dy="3" font-size="78%">相</tspan><tspan dy="-3"> = v</tspan><tspan dy="3" font-size="78%">r</tspan><tspan dy="-3">·ê</tspan><tspan dy="3" font-size="78%">r</tspan><tspan dy="-3"> + r·ω</tspan><tspan dy="3" font-size="78%">1</tspan><tspan dy="-3">·ê</tspan><tspan dy="3" font-size="78%">θ</tspan><tspan dy="-3">（相对速度：含径向 + 切向）</tspan></text>
+  <use href="#va-green" x="465.2" y="180"/>
+  <circle cx="450" cy="212" r="4" fill="#2563eb"/>
+  <text x="462" y="216" font-size="11.2" font-weight="600" fill="#1d4ed8">v<tspan dy="3" font-size="78%">牵</tspan><tspan dy="-3"> = ω</tspan><tspan dy="3" font-size="78%">b</tspan><tspan dy="-3"> × r = r·ω</tspan><tspan dy="3" font-size="78%">b</tspan><tspan dy="-3">·ê</tspan><tspan dy="3" font-size="78%">θ</tspan><tspan dy="-3">（牵连速度：纯切向 ⊥ r）</tspan></text>
+  <use href="#va-blue" x="465.2" y="204"/><use href="#va-blue" x="495.3" y="204"/><use href="#va-blue" x="521.3" y="204"/><use href="#va-blue" x="688.9" y="204"/>
+
+  <!-- 向下求导连接箭头 -->
+  <line x1="654" y1="228" x2="654" y2="252" stroke="#059669" stroke-width="2.2" marker-end="url(#arrow-green)"/>
+  <text x="666" y="246" font-size="11" font-weight="700" fill="#15803d">对时间 t 再求导</text>
+
+  <!-- Step 2 卡片 -->
+  <rect x="432" y="256" width="444" height="236" rx="10" fill="#ffffff" stroke="#86efac" stroke-width="1.6"/>
+  <text x="446" y="278" font-size="11.5" font-weight="700" fill="#15803d">Step 2：对时间 t 第 2 次求导（绝对加速度 a = dv / dt）</text>
+  <use href="#va-green2" x="666.9" y="266"/><use href="#va-green2" x="695.0" y="266"/>
+  <text x="446" y="304" font-size="12" font-weight="700" fill="#0f172a">a  =  a<tspan dy="3" font-size="78%">相</tspan><tspan dy="-3">  +  a</tspan><tspan dy="3" font-size="78%">牵心</tspan><tspan dy="-3">  +  a</tspan><tspan dy="3" font-size="78%">牵切</tspan><tspan dy="-3">  +  a</tspan><tspan dy="3" font-size="78%">科</tspan></text>
+  <use href="#va-dark" x="449.5" y="292"/><use href="#va-dark" x="477.0" y="292"/><use href="#va-dark" x="514.1" y="292"/><use href="#va-dark" x="560.8" y="292"/><use href="#va-dark" x="607.4" y="292"/>
+
+  <!-- 4 项加速度（均给叉积式 + 极坐标式） -->
+  <circle cx="450" cy="332" r="4" fill="#059669"/>
+  <text x="462" y="336" font-size="11.5" font-weight="700" fill="#065f46">a<tspan dy="3" font-size="78%">相</tspan><tspan dy="-3"> = (a</tspan><tspan dy="3" font-size="78%">r</tspan><tspan dy="-3"> − r·ω</tspan><tspan dy="3" font-size="78%">1</tspan><tspan dy="-3">²)·ê</tspan><tspan dy="3" font-size="78%">r</tspan><tspan dy="-3"> + (r·α</tspan><tspan dy="3" font-size="78%">1</tspan><tspan dy="-3"> + 2·v</tspan><tspan dy="3" font-size="78%">r</tspan><tspan dy="-3">·ω</tspan><tspan dy="3" font-size="78%">1</tspan><tspan dy="-3">)·ê</tspan><tspan dy="3" font-size="78%">θ</tspan></text>
+  <use href="#va-green" x="465.4" y="324"/>
+
+  <circle cx="450" cy="368" r="4" fill="#d97706"/>
+  <text x="462" y="372" font-size="11.5" font-weight="700" fill="#b45309">a<tspan dy="3" font-size="78%">牵心</tspan><tspan dy="-3"> = ω</tspan><tspan dy="3" font-size="78%">b</tspan><tspan dy="-3"> × (ω</tspan><tspan dy="3" font-size="78%">b</tspan><tspan dy="-3"> × r) = −r·ω</tspan><tspan dy="3" font-size="78%">b</tspan><tspan dy="-3">²·ê</tspan><tspan dy="3" font-size="78%">r</tspan><tspan dy="-3"> （向心）</tspan></text>
+  <use href="#va-amber" x="465.4" y="360"/><use href="#va-amber" x="505.6" y="360"/><use href="#va-amber" x="539.7" y="360"/><use href="#va-amber" x="566.7" y="360"/>
+
+  <circle cx="450" cy="404" r="4" fill="#2563eb"/>
+  <text x="462" y="408" font-size="11.5" font-weight="700" fill="#1d4ed8">a<tspan dy="3" font-size="78%">牵切</tspan><tspan dy="-3"> = α</tspan><tspan dy="3" font-size="78%">b</tspan><tspan dy="-3"> × r = +r·α</tspan><tspan dy="3" font-size="78%">b</tspan><tspan dy="-3">·ê</tspan><tspan dy="3" font-size="78%">θ</tspan><tspan dy="-3"> （牵连切向）</tspan></text>
+  <use href="#va-blue" x="465.4" y="396"/><use href="#va-blue" x="504.8" y="396"/><use href="#va-blue" x="530.9" y="396"/>
+
+  <circle cx="450" cy="440" r="4" fill="#dc2626"/>
+  <text x="462" y="444" font-size="11.5" font-weight="700" fill="#b91c1c">a<tspan dy="3" font-size="78%">科</tspan><tspan dy="-3"> = 2·ω</tspan><tspan dy="3" font-size="78%">b</tspan><tspan dy="-3"> × v</tspan><tspan dy="3" font-size="78%">相</tspan><tspan dy="-3"> （科氏耦合加速度）</tspan></text>
+  <use href="#va-red" x="465.4" y="432"/><use href="#va-red" x="509.9" y="432"/><use href="#va-red" x="537.7" y="432"/>
+  <text x="486" y="468" font-size="11.5" font-weight="700" fill="#b91c1c">= −2·r·ω<tspan dy="3" font-size="78%">1</tspan><tspan dy="-3">·ω</tspan><tspan dy="3" font-size="78%">b</tspan><tspan dy="-3">·ê</tspan><tspan dy="3" font-size="78%">r</tspan><tspan dy="-3"> + 2·v</tspan><tspan dy="3" font-size="78%">r</tspan><tspan dy="-3">·ω</tspan><tspan dy="3" font-size="78%">b</tspan><tspan dy="-3">·ê</tspan><tspan dy="3" font-size="78%">θ</tspan></text>
+
+  <!-- 栏间递进小箭头 -->
+  <line x1="402" y1="284" x2="418" y2="284" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow-slate)"/>
+  <line x1="890" y1="284" x2="906" y2="284" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow-slate)"/>
+
+  <!-- ==================== 右栏 ③：乘 m 移项 → 三大假想力 ==================== -->
+  <g filter="url(#soft-shadow)">
+    <rect x="908" y="64" width="348" height="440" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+  <rect x="920" y="78" width="324" height="26" rx="6" fill="#fef3c7"/>
+  <text x="1082" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">③ 乘 m 移项 → 旋转系三大假想力</text>
+
+  <!-- 顶部移项方程卡 -->
+  <rect x="920" y="112" width="324" height="64" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.6"/>
+  <text x="934" y="135" font-size="11" font-weight="600" fill="#92400e">由 F<tspan dy="3" font-size="78%">真</tspan><tspan dy="-3"> = m·a 移项，使旋转系恢复牛顿第二定律：</tspan></text>
+  <use href="#va-amber2" x="951.5" y="123"/><use href="#va-amber2" x="995.8" y="123"/>
+  <text x="934" y="163" font-size="13" font-weight="700" fill="#0f172a">F<tspan dy="3" font-size="78%">真</tspan><tspan dy="-3"> + </tspan><tspan fill="#c2410c">F</tspan><tspan dy="3" font-size="78%" fill="#c2410c">离</tspan><tspan dy="-3"> + </tspan><tspan fill="#1d4ed8">F</tspan><tspan dy="3" font-size="78%" fill="#1d4ed8">欧</tspan><tspan dy="-3"> + </tspan><tspan fill="#b91c1c">F</tspan><tspan dy="3" font-size="78%" fill="#b91c1c">科</tspan><tspan dy="-3"> = m·a</tspan><tspan dy="3" font-size="78%">相</tspan></text>
+  <use href="#va-dark" x="937.8" y="150"/><use href="#va-amber" x="971.1" y="150"/><use href="#va-blue" x="1004.4" y="150"/><use href="#va-red" x="1037.6" y="150"/><use href="#va-dark" x="1089.6" y="150"/>
+
+  <!-- 假想力卡片 1：离心力 -->
+  <rect x="920" y="188" width="324" height="94" rx="10" fill="url(#bg-amber)" stroke="#f59e0b" stroke-width="1.6"/>
+  <text x="932" y="214" font-size="11.5" font-weight="700" fill="#c2410c">离心力  F<tspan dy="3" font-size="78%">离</tspan><tspan dy="-3"> = −m·a</tspan><tspan dy="3" font-size="78%">牵心</tspan><tspan dy="-3"> = −m·ω</tspan><tspan dy="3" font-size="78%">b</tspan><tspan dy="-3"> × (ω</tspan><tspan dy="3" font-size="78%">b</tspan><tspan dy="-3"> × r)</tspan></text>
+  <use href="#va-amber" x="976.7" y="202"/><use href="#va-amber" x="1031.0" y="202"/><use href="#va-amber" x="1095.6" y="202"/><use href="#va-amber" x="1129.8" y="202"/><use href="#va-amber" x="1156.7" y="202"/>
+  <text x="932" y="242" font-size="11.2" font-weight="600" fill="#9a3412">极坐标：= +m·r·ω<tspan dy="3" font-size="78%">b</tspan><tspan dy="-3">²·ê</tspan><tspan dy="3" font-size="78%">r</tspan><tspan dy="-3">（径向向外甩）</tspan></text>
+  <text x="932" y="268" font-size="10.8" font-weight="600" fill="#7c2d12">抵消 m·a<tspan dy="3" font-size="78%">牵心</tspan><tspan dy="-3">；旋转系任意运动状态均存在</tspan></text>
+  <use href="#va-amber2" x="975.7" y="256"/>
+
+  <!-- 假想力卡片 2：欧拉力 -->
+  <rect x="920" y="294" width="324" height="94" rx="10" fill="url(#bg-blue)" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="932" y="320" font-size="11.5" font-weight="700" fill="#1d4ed8">欧拉力  F<tspan dy="3" font-size="78%">欧</tspan><tspan dy="-3"> = −m·a</tspan><tspan dy="3" font-size="78%">牵切</tspan><tspan dy="-3"> = −m·α</tspan><tspan dy="3" font-size="78%">b</tspan><tspan dy="-3"> × r</tspan></text>
+  <use href="#va-blue" x="976.7" y="308"/><use href="#va-blue" x="1031.0" y="308"/><use href="#va-blue" x="1094.8" y="308"/><use href="#va-blue" x="1120.9" y="308"/>
+  <text x="932" y="348" font-size="11.2" font-weight="600" fill="#1e40af">极坐标：= −m·r·α<tspan dy="3" font-size="78%">b</tspan><tspan dy="-3">·ê</tspan><tspan dy="3" font-size="78%">θ</tspan><tspan dy="-3">（切向反加速方向）</tspan></text>
+  <text x="932" y="374" font-size="10.8" font-weight="600" fill="#1e3a8a">抵消 m·a<tspan dy="3" font-size="78%">牵切</tspan><tspan dy="-3">；机身变速旋转 (α</tspan><tspan dy="3" font-size="78%">b</tspan><tspan dy="-3"> ≠ 0) 出现</tspan></text>
+  <use href="#va-blue2" x="975.7" y="362"/>
+
+  <!-- 假想力卡片 3：科氏力 -->
+  <rect x="920" y="400" width="324" height="94" rx="10" fill="url(#bg-red)" stroke="#f87171" stroke-width="1.6"/>
+  <text x="932" y="426" font-size="11.5" font-weight="700" fill="#b91c1c">科氏力  F<tspan dy="3" font-size="78%">科</tspan><tspan dy="-3"> = −m·a</tspan><tspan dy="3" font-size="78%">科</tspan><tspan dy="-3"> = −2·m·ω</tspan><tspan dy="3" font-size="78%">b</tspan><tspan dy="-3"> × v</tspan><tspan dy="3" font-size="78%">相</tspan></text>
+  <use href="#va-red" x="976.7" y="414"/><use href="#va-red" x="1031.0" y="414"/><use href="#va-red" x="1099.9" y="414"/><use href="#va-red" x="1127.7" y="414"/>
+  <text x="932" y="454" font-size="11" font-weight="600" fill="#991b1b">极坐标：= +2·m·r·ω<tspan dy="3" font-size="78%">1</tspan><tspan dy="-3">·ω</tspan><tspan dy="3" font-size="78%">b</tspan><tspan dy="-3">·ê</tspan><tspan dy="3" font-size="78%">r</tspan><tspan dy="-3"> − 2·m·v</tspan><tspan dy="3" font-size="78%">r</tspan><tspan dy="-3">·ω</tspan><tspan dy="3" font-size="78%">b</tspan><tspan dy="-3">·ê</tspan><tspan dy="3" font-size="78%">θ</tspan></text>
+  <text x="932" y="480" font-size="10.8" font-weight="600" fill="#7f1d1d">抵消 m·a<tspan dy="3" font-size="78%">科</tspan><tspan dy="-3">；旋转与腿相对运动耦合时出现</tspan></text>
+  <use href="#va-red2" x="975.7" y="468"/>
+</svg>
